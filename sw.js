@@ -1,6 +1,6 @@
 /* Bevilget service worker: gjør siden tilgjengelig offline.
    Øk VERSION når du publiserer en ny versjon, så hentes alt på nytt. */
-const VERSION = 'bevilget-v1';
+const VERSION = 'bevilget-v5';
 const PRECACHE = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png', './icons/apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
