@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Analysemetode og terskler · Bevilget</title>
+<link rel="icon" href="icons/favicon-32.png" type="image/png" sizes="32x32">
+<style>@font-face{font-family:'Public Sans';font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/PublicSans.woff2) format('woff2')}
+@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:200 900;font-display:swap;src:url(fonts/SourceSerif4.woff2) format('woff2')}
+@font-face{font-family:'Schibsted Grotesk';font-style:normal;font-weight:400 900;font-display:swap;src:url(fonts/SchibstedGrotesk.woff2) format('woff2')}
+
+:root{color-scheme:light dark;--ink:light-dark(#10181c,#e8eef0);--t2:light-dark(#3d4a52,#b6c2c9);--bg:light-dark(#fff,#0c1417);--panel:light-dark(#f4f7f8,#13202a);--line:light-dark(#d9e1e4,#26363f);--acc:light-dark(#0a6b80,#6fc6d8)}
+html[data-theme=light]{color-scheme:light}html[data-theme=dark]{color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'Public Sans',system-ui,sans-serif}
+main{max-width:78ch;margin:0 auto;padding:20px 20px 60px}
+header{border-bottom:1px solid var(--line);padding:12px 20px}header a{color:var(--ink);text-decoration:none;font-weight:800}
+h1,h2,h3{font-family:'Source Serif 4',Georgia,serif;line-height:1.25}h1{font-size:32px;margin:18px 0 6px}h2{font-size:22px;margin:30px 0 8px}h3{font-size:18px;margin:20px 0 6px}
+a{color:var(--acc)}.ingress{font-size:18px;color:var(--t2)}.dato{color:var(--t2);font-size:14px}
+mark{background:light-dark(#fff1b8,#5a4a00);color:inherit;padding:0 3px;border-radius:3px}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:10px 0}td,th{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}th{font-weight:700}
+.boks{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px 16px;margin:14px 0}
+.merke{font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;border:1px solid currentColor}
+footer{border-top:1px solid var(--line);padding:16px 20px;color:var(--t2);font-size:14px;text-align:center}
+.scroll{overflow-x:auto}
+</style>
+<script>try{var t=localStorage.getItem('bevilget.tema');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;}catch(e){}</script>
+</head>
+<body>
+<header><a href="./">← Bevilget</a></header>
+<main>
+<h1>Analysemetode og terskler</h1>
+<p class="dato">Versjon v10d. Sist oppdatert: 14. desember 2026</p>
+<p class="ingress">Denne siden forklarer hvordan Bevilget regner, hvilke valg som er gjort, og hva resultatene ikke kan brukes til. Oppskriften for å regne ut selve budsjettet fra blå bok står i <a href="metode.html">Slik regner du ut statsbudsjettet selv</a>.</p>
+
+<h2>1. Hva er fakta, og hva er Bevilgets egne valg?</h2>
+<table><thead><tr><th>Type</th><th>Eksempler på Bevilget</th></tr></thead><tbody>
+<tr><td><b>Dokumenterte fakta</b> (offisielle tall)</td><td>Vedtatte bevilgninger per kapittel og post (blå bok), regjeringens forslag (Gul bok, Prop. 1 S), skatte- og avgiftssatser (Prop. 1 LS), KPI og folketall (SSB), skattetrykk (Nasjonalbudsjettet).</td></tr>
+<tr><td><b>Egne beregninger</b></td><td>Omregning til 2026-kroner, per innbygger, gruppering av kapitler i 24 områder, andeler, «mot lik vekst», husholdningssimulatoren.</td></tr>
+<tr><td><b>Metodiske forutsetninger</b></td><td>KPI som deflator, hvilke kapitler som hører til hvert område, at husholdningen er lik i alle år, SIFO-forbruk som anslag.</td></tr>
+<tr><td><b>Skjønnsmessige terskler</b></td><td>1 og 2 prosentpoeng for «lavere/høyere vekst enn budsjettet», 0,5 % for «lavere i faste kroner», 5 prosentpoeng for «ekstra løft», 30 % for brudd.</td></tr>
+<tr><td><b>Gjengitte vurderinger</b></td><td>Årsanalysene er sammendrag av regjeringens egen beskrivelse i Nasjonalbudsjettet. Ordet «prioriterer» der er regjeringens.</td></tr>
+<tr><td><b>Hypoteser</b></td><td>Når Bevilget skriver at noe «kan» skyldes lønnsvekst, regelstyrte utgifter eller midlertidige tiltak, er det mulige forklaringer, ikke dokumenterte årsaker.</td></tr>
+</tbody></table>
+<p>Bevilget gjør ingen politiske vurderinger av om prioriteringene er riktige.</p>
+
+<h2>2. Datagrunnlag</h2>
+<ul>
+<li><b>Vedtatt budsjett:</b> Stortinget, <a href="https://www.stortinget.no/no/Saker-og-publikasjoner/Statsbudsjettet/Vedtatt-budsjett/">Vedtatt statsbudsjett (blå bok)</a> 2006–2026. Brukes til områdene, «vekst mot budsjettet» og «endring mellom år». Summene er kontrollert mot saldert budsjett. Blå bok 2027 er ikke publisert ennå.</li>
+<li><b>Forslag og hovedtall:</b> Finansdepartementet, <a href="https://www.regjeringen.no/no/statsbudsjett/">Statsbudsjettet</a> (Gul bok, Nasjonalbudsjettet, Revidert nasjonalbudsjett). For 2027: <a href="https://www.regjeringen.no/no/statsbudsjett/2027/statsbudsjettet-2027-statens-inntekter-og-utgifter/id3173250/">Statens inntekter og utgifter 2027</a>.</li>
+<li><b>Priser:</b> SSB, <a href="https://www.ssb.no/statbank/table/03014">tabell 03014 Konsumprisindeksen</a>. 2026 og 2027 delvis anslag.</li>
+<li><b>Folketall:</b> SSB, <a href="https://www.ssb.no/statbank/table/05803">tabell 05803</a>, folkemengde 1. januar. 2027 er anslag.</li>
+<li><b>Skatteregler:</b> Finansdepartementet, Prop. 1 LS for hvert år (vedtatte satser). <a href="https://www.skatteetaten.no/satser/">Skatteetatens satser</a> for kontroll.</li>
+<li><b>Stønader:</b> NAV, <a href="https://www.nav.no/barnetrygd">barnetrygd</a> og <a href="https://www.nav.no/kontantstotte">kontantstøtte</a>.</li>
+<li><b>Forbruk:</b> OsloMet SIFO, <a href="https://www.oslomet.no/om/sifo/referansebudsjettet">referansebudsjettet</a> (priser mai 2026). Tallene er i dag hentet via en sekundærkilde (smartepenger.no) og skal kontrolleres mot SIFO.</li>
+</ul>
+<p>Full kildeliste med dokumenter per år står i menyen under «Kildeliste (APA 7)». Kildene oppdateres når nye dokumenter kommer; revisjoner (for eksempel SSBs hovedrevisjon av nasjonalregnskapet i 2024) er omtalt der de påvirker tallene.</p>
+
+<h2>3. Faste kroner: hvilken prisindeks?</h2>
+<p>Bevilget regner om til 2026-kroner med konsumprisindeksen (KPI). KPI måler prisene på det husholdningene kjøper. Statens utgifter består i stor grad av lønn, bygg, utstyr og overføringer, og prisen på disse kan vokse annerledes:</p>
+<table><thead><tr><th>Metode</th><th>Hva den måler</th><th>Begrensning</th></tr></thead><tbody>
+<tr><td>KPI (brukes)</td><td>Prisene for husholdningene. Godt egnet for overføringer som pensjon og barnetrygd.</td><td>Undervurderer kostnadsveksten i lønnstunge tjenester når lønnsveksten er høyere enn prisveksten.</td></tr>
+<tr><td>Lønnsvekst (frontfag / årslønn)</td><td>Hva det koster å holde like mange ansatte.</td><td>Tar ikke med varer, bygg og utstyr. Vises i dag bare som et flagg for lønnstunge områder.</td></tr>
+<tr><td>Kommunal deflator</td><td>Pris- og lønnsvekst i kommunesektoren, brukt av regjeringen i kommuneopplegget.</td><td>Gjelder kommunene, ikke statlige formål.</td></tr>
+<tr><td>Prisindekser for offentlig konsum (nasjonalregnskapet)</td><td>Prisutviklingen for det offentlige faktisk kjøper, per sektor.</td><td>Ikke lagt inn ennå. Revideres av SSB.</td></tr>
+<tr><td>Sektorspesifikke indekser</td><td>For eksempel byggekostnader for vei og bane, eller forsvarsmateriell.</td><td>Ikke lagt inn ennå. Krever valg per område.</td></tr>
+</tbody></table>
+<p><b>Viktig:</b> fordi alle områder regnes om med samme indeks, påvirker valget av deflator ikke rangeringen i «vekst mot budsjettet» (forskjellen mellom et område og budsjettet). Valget påvirker derimot hvilke områder som er «lavere i faste kroner». Med lønnsvekst i stedet for KPI øker antall slike tilfeller fra 94 til 113 i årene 2009–2026 (egen beregning). Sammenligning med flere deflatorer står på planen.</p>
+
+<h2 id="vekst">4. Vekst mot budsjettet og endring mellom år</h2>
+<p>Disse analysene skiller mellom seks måter å måle vekst på. Bevilget viser i dag de fire første:</p>
+<ol>
+<li><b>Nominell vekst</b> (løpende kroner) – vises i «Endring mellom år».</li>
+<li><b>Realvekst</b> (faste kroner, KPI) – standard.</li>
+<li><b>Vekst per innbygger</b> – vises i «Endring mellom år» og som flagg.</li>
+<li><b>Vekst relativt til totalbudsjettet</b> – grunnlaget for «lavere/høyere vekst enn budsjettet».</li>
+<li><b>Vekst per relevant brukergruppe</b> (for eksempel per pensjonist, per elev, per innbygger over 80) – <i>ikke med ennå</i>.</li>
+<li><b>Vekst relativt til dokumentert behov</b> – <i>ikke med</i>. Krever behovsindikatorer som Bevilget ikke har.</li>
+</ol>
+<p>Derfor bruker Bevilget ikke ordet «nedprioritert» som konklusjon. Når et område vokser mindre enn budsjettet, står det «lavere vekst enn budsjettet», fordi det er det eneste tallene dokumenterer.</p>
+<h3>Terskler og hvorfor de er valgt</h3>
+<table><thead><tr><th>Klassifisering</th><th>Terskel</th><th>Begrunnelse</th></tr></thead><tbody>
+<tr><td>Lavere i faste kroner</td><td>Fall over 0,5 % etter KPI</td><td>Skiller små avrundinger og prisanslag fra reell nedgang.</td></tr>
+<tr><td>Lavere / høyere vekst enn budsjettet (år for år)</td><td>1 prosentpoeng under / over budsjettveksten</td><td>Mindre avvik skyldes ofte tekniske endringer. Valgt skjønnsmessig.</td></tr>
+<tr><td>Vokst mer enn budsjettet / lavere i faste kroner (mellom to valgfrie år)</td><td>2 prosentpoeng og 0,3 mrd. / fall over 2 %</td><td>Lengre perioder gir større tilfeldige avvik. Valgt skjønnsmessig.</td></tr>
+<tr><td>Etter ekstra løft året før</td><td>Året før minst 5 prosentpoeng over budsjettet og 0,3 mrd., og minst halvparten gis tilbake</td><td>Skiller tilbakeføring etter midlertidige tiltak (pandemi, kriser) fra ny nedgang.</td></tr>
+<tr><td>Brudd i serien</td><td>Endring over 30 % og over 1 mrd., eller kjent omlegging</td><td>Så store endringer skyldes oftest at utgifter er flyttet mellom kapitler.</td></tr>
+<tr><td>Vedvarende mønster</td><td>Andelen faller i minst 4 av 5 år</td><td>Ett år kan være tilfeldig.</td></tr>
+</tbody></table>
+<p>Den ulike grensen i de to visningene (1 og 2 prosentpoeng) er et kjent avvik som skal samordnes.</p>
+<h3>Følsomhetsanalyse</h3>
+<p>Egen beregning for alle årspar 2007–2026, om lag 22 områder per år (uten «alt annet», nye poster og brudd):</p>
+<table><thead><tr><th>Grense</th><th>Lavere vekst</th><th>Om lag som budsjettet</th><th>Høyere vekst</th></tr></thead><tbody>
+<tr><td>0 prosentpoeng</td><td>125</td><td>0</td><td>205</td></tr>
+<tr><td>0,5 prosentpoeng</td><td>109</td><td>33</td><td>188</td></tr>
+<tr><td><b>1 prosentpoeng (brukes)</b></td><td><b>94</b></td><td><b>67</b></td><td><b>169</b></td></tr>
+<tr><td>2 prosentpoeng</td><td>66</td><td>125</td><td>139</td></tr>
+<tr><td>3 prosentpoeng</td><td>41</td><td>170</td><td>119</td></tr>
+</tbody></table>
+<p>Grensen for «ekstra løft året før»: 2 prosentpoeng gir 25 tilfeller, 3 gir 22, 5 (brukes) gir 12, 8 gir 7. Resultatene er altså følsomme for tersklene. Klassifiseringen av et enkelt område i et enkelt år bør ikke brukes som konklusjon uten å se på tallene bak.</p>
+<h3>Hva analysen ikke tar hensyn til</h3>
+<p>Befolkningens alder, antall brukere, endringer i tjenestebehov, oppgaveoverføring mellom stat, fylke og kommune, produktivitet, kostnadsutvikling i sektoren, engangsbevilgninger og endret organisering eller finansiering. Skal resultatene brukes som grunnlag for konklusjoner om prioritering, bør flere av disse forholdene undersøkes.</p>
+
+<h2 id="omrader">5. Områdene: hvilke kapitler inngår</h2>
+<p>Hvert område er en fast liste med kapitler i blå bok (poster under 90, det vil si uten lån og avdrag). «Alt annet» er resten av utgiftene utenom olje, slik at områdene summerer til blå bok-totalen og ingenting telles to ganger. Innvandring og integrering er samlet etter kapittelnavn fordi kapittelnumrene har endret seg flere ganger. Militær støtte til Ukraina er trukket ut av forsvar fra 2023.</p>
+<div class="scroll"><table><thead><tr><th>Område</th><th>Kapitler og avgrensning</th><th>2026, mrd. kr</th></tr></thead><tbody><tr><td>Forsvar</td><td>Kap. 1700–1799 uten militær støtte til Ukraina.</td><td>112.6</td></tr><tr><td>Militær støtte til Ukraina</td><td>Egen post fra 2023. Poster under kap. 1700–1799 merket Ukraina.</td><td>67.2</td></tr><tr><td>Helse: sykehusene</td><td>Kap. 732 Regionale helseforetak.</td><td>237.4</td></tr><tr><td>Helse: legemidler, fastlege og annen helse</td><td>Kap. 700–759 (uten 732) og folketrygdens helsetjenester kap. 2700–2799.</td><td>57.3</td></tr><tr><td>Eldreomsorg og kommunale helse- og omsorgstjenester (statlige tilskudd)</td><td>Kap. 760–799. Hoveddelen av eldreomsorgen betales av kommunene, i hovedsak fra rammetilskuddet og skatteinntektene.</td><td>10.8</td></tr><tr><td>Skole (statlige tilskudd)</td><td>Kap. 220–230. Grunnskolen og videregående betales i hovedsak av kommunene og fylkeskommunene.</td><td>15.9</td></tr><tr><td>Barnehage (statlige tilskudd)</td><td>Kap. 231. Fra 2011 gikk det meste av barnehagetilskuddet inn i rammetilskuddet til kommunene.</td><td>1.9</td></tr><tr><td>Høyere utdanning, fagskoler og forskning</td><td>Kap. 240, 250–289 og Lånekassen kap. 2410 (uten utlån).</td><td>89.3</td></tr><tr><td>Familie og barnevern</td><td>Barnetrygd, kontantstøtte, foreldrepenger, bidragsforskudd og statlig barnevern.</td><td>77.5</td></tr><tr><td>Alderspensjon</td><td>Folketrygden kap. 2670–2699 (alderspensjon, etterlatte, gravferd).</td><td>356.0</td></tr><tr><td>Sykepenger, uføretrygd, arbeid og NAV</td><td>NAV, arbeidsmarkedstiltak, dagpenger, sykepenger, arbeidsavklaringspenger, uføretrygd og andre ytelser.</td><td>360.1</td></tr><tr><td>Kommuner og fylker (rammetilskudd mv.)</td><td>Kap. 571–575: rammetilskudd og tilskudd til ressurskrevende tjenester. Kommunene bruker dette til skole, barnehage, eldreomsorg og annet.</td><td>279.4</td></tr><tr><td>Samferdsel: vei</td><td>Statens vegvesen, Nye Veier og Vegtilsynet.</td><td>50.4</td></tr><tr><td>Samferdsel: jernbane og kollektiv</td><td>Jernbane og særskilte transporttiltak (bl.a. byvekstavtaler og belønningsordningen).</td><td>40.6</td></tr><tr><td>Samferdsel: fly, kyst og post</td><td>Kap. 1300, 1301, 1310–1319 og 1360–1399.</td><td>7.5</td></tr><tr><td>Politi og justis</td><td>Kap. 400–489.</td><td>55.2</td></tr><tr><td>Innvandring og integrering</td><td>UDI, UNE, IMDi, bosetting, norskopplæring og flyktningtiltak i Norge. Kapitlene har skiftet nummer og departement flere ganger og er derfor samlet etter navn.</td><td>30.7</td></tr><tr><td>Bistand</td><td>Kap. 140–179.</td><td>45.2</td></tr><tr><td>Klima og miljø</td><td>Kap. 1400–1499.</td><td>27.8</td></tr><tr><td>Landbruk og mat</td><td>Inkl. jordbruksavtalen.</td><td>35.0</td></tr><tr><td>Næring og fiskeri</td><td>Kap. 900–999.</td><td>22.9</td></tr><tr><td>Kultur</td><td>Kap. 300–399.</td><td>27.1</td></tr><tr><td>Renter på statsgjelden</td><td>Kap. 1650.</td><td>20.1</td></tr><tr><td>Alt annet</td><td>Resten av statens utgifter utenom olje.</td><td>146.0</td></tr><tr><td>Inntekt: Skatt på inntekt og formue</td><td>Fra blå bok, Stortingets inntektsgruppering</td><td>514.9</td></tr><tr><td>Inntekt: Arbeidsgiveravgift og trygdeavgift</td><td>Fra blå bok, Stortingets inntektsgruppering</td><td>514.2</td></tr><tr><td>Inntekt: Merverdiavgift</td><td>Fra blå bok, Stortingets inntektsgruppering</td><td>421.0</td></tr><tr><td>Inntekt: Avgifter på bil og drivstoff</td><td>Kap. 5536 og 5538 (motorvognavgifter og veibruksavgift på drivstoff).</td><td>26.7</td></tr><tr><td>Inntekt: Elavgift</td><td>Fra blå bok, Stortingets inntektsgruppering</td><td>6.2</td></tr><tr><td>Inntekt: Avgifter på tobakk og alkohol</td><td>Fra blå bok, Stortingets inntektsgruppering</td><td>24.0</td></tr><tr><td>Inntekt: Andre avgifter og inntekter</td><td>Toll, andre særavgifter, renter og utbytte, gebyrer m.m.</td><td>210.2</td></tr></tbody></table></div>
+<p><b>Kjente brudd:</b> 2010 (arbeidsavklaringspenger), 2011 (barnehagetilskuddet inn i rammetilskuddet), 2023 (Ukraina som egen post). Andre hopp over 30 % merkes automatisk. En fullstendig oversikt over kapitler per år, flytting av ansvar og endrede finansieringsmodeller er under arbeid. Data: <a href="data/omrader.json">omrader.json</a> (mrd. løpende kroner per område og år).</p>
+
+<h2 id="simulator">6. Husholdningssimulatoren</h2>
+<p>Simulatoren er en <b>statisk beregningsmodell</b>. Den regner ut hva hvert års regler gir for samme husholdning, og antar at husholdningen ikke endrer atferd når reglene endres. I virkeligheten kan folk jobbe mer eller mindre, bytte bil eller endre forbruk når skatter og avgifter endres. Resultatene er derfor regneeksempler, ikke anslag på hva en bestemt husholdning faktisk betalte.</p>
+<table><thead><tr><th>Element</th><th>Type</th><th>Kommentar</th></tr></thead><tbody>
+<tr><td>Skatt på lønn (alminnelig inntekt, trinnskatt, trygdeavgift, personfradrag, minstefradrag, rentefradrag, foreldrefradrag)</td><td>Regelverk, forenklet</td><td>Satser fra Prop. 1 LS. Fradrag deles likt mellom voksne. Andre fradrag og særregler er ikke med.</td></tr>
+<tr><td>Formuesskatt og utbytte</td><td>Regelverk, forenklet</td><td>Verdsettelsesrabatter og bunnfradrag per år; uten skjermingsfradrag.</td></tr>
+<tr><td>Barnetrygd, kontantstøtte, barnehagepris</td><td>Regelverk</td><td>Satser fra NAV og budsjettvedtak. Søskenmoderasjon og utvidet barnetrygd er forenklet.</td></tr>
+<tr><td>Moms og særavgifter per forbrukspost</td><td>Regelverk + anslag</td><td>Satsene er regelverk; hvor stor del av forbruket som har avgift, er anslag.</td></tr>
+<tr><td>Drivstoff og strøm</td><td>Historiske data + regelverk</td><td>Pris per år og avgifter per liter/kWh; strømpris 2008–2011 er anslag.</td></tr>
+<tr><td>Renter</td><td>Historiske data</td><td>SSBs gjennomsnittlige boliglånsrente og Lånekassens rente.</td></tr>
+<tr><td>Mat og øvrig forbruk</td><td>Anslag</td><td>SIFOs referansebudsjett 2026, ført tilbake med KPI.</td></tr>
+<tr><td>Lønn tilbake i tid</td><td>Modellforutsetning</td><td>Følger frontfagsrammen.</td></tr>
+<tr><td>Verdien av offentlige tjenester (barnehage, SFO, skole, helse)</td><td>Anslag</td><td>Gjennomsnittlige kostnader per plass eller innbygger; kommunene bruker ulikt.</td></tr>
+<tr><td>Kommunale gebyrer, eiendomsskatt, bompenger</td><td>Brukerens egne tall</td><td>Ikke beregnet per kommune.</td></tr>
+<tr><td>Pensjonister, bostøtte, frikort</td><td>Ikke med</td><td>Se «Om tallene».</td></tr>
+</tbody></table>
+<p>Kontroll: skatten for en eksempelhusholdning i 2026 er sammenlignet med utgiverens regneark og stemmer. Simulatoren er ikke kontrollert mot Skatteetatens skattekalkulator for alle år. Alt regnes ut i nettleseren; ingen tall sendes eller lagres.</p>
+
+<h2>7. Automatisk tekst og KI</h2>
+<p>Tekstene i «Vekst mot budsjettet», «Endring mellom år» og overskriftene på forsiden lages av et dataprogram med faste regler, likt for alle år. Programmet beskriver tall og sammenligninger. Det skal ikke påstå årsaker; der det nevner mulige forklaringer, står det «kan». Koden, tekstene og sammenstillingen er laget med hjelp av KI og kontrollert av utgiveren. Ingenting er fagfellevurdert.</p>
+
+<h2>8. Etterprøvbarhet</h2>
+<p>All beregningskode ligger i nettsiden og kan leses i nettleseren. Kildekoden ligger i et åpent repositorium på GitHub. Områdeinndelingen kan lastes ned som JSON. Endringer står i <a href="om.html">endringsloggen</a>.</p>
+
+</main>
+<footer><a href="./">Bevilget</a> · <a href="om.html">Om Bevilget</a> · <a href="analysemetode.html">Analysemetode</a> · <a href="personvern.html">Personvern</a> · <a href="informasjonskapsler.html">Informasjonskapsler</a> · <a href="ansvar.html">Ansvar og forbehold</a></footer>
+</body>
+</html>

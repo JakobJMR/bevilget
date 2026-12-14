@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Informasjonskapsler og lokal lagring · Bevilget</title>
+<link rel="icon" href="icons/favicon-32.png" type="image/png" sizes="32x32">
+<style>@font-face{font-family:'Public Sans';font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/PublicSans.woff2) format('woff2')}
+@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:200 900;font-display:swap;src:url(fonts/SourceSerif4.woff2) format('woff2')}
+@font-face{font-family:'Schibsted Grotesk';font-style:normal;font-weight:400 900;font-display:swap;src:url(fonts/SchibstedGrotesk.woff2) format('woff2')}
+
+:root{color-scheme:light dark;--ink:light-dark(#10181c,#e8eef0);--t2:light-dark(#3d4a52,#b6c2c9);--bg:light-dark(#fff,#0c1417);--panel:light-dark(#f4f7f8,#13202a);--line:light-dark(#d9e1e4,#26363f);--acc:light-dark(#0a6b80,#6fc6d8)}
+html[data-theme=light]{color-scheme:light}html[data-theme=dark]{color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'Public Sans',system-ui,sans-serif}
+main{max-width:78ch;margin:0 auto;padding:20px 20px 60px}
+header{border-bottom:1px solid var(--line);padding:12px 20px}header a{color:var(--ink);text-decoration:none;font-weight:800}
+h1,h2,h3{font-family:'Source Serif 4',Georgia,serif;line-height:1.25}h1{font-size:32px;margin:18px 0 6px}h2{font-size:22px;margin:30px 0 8px}h3{font-size:18px;margin:20px 0 6px}
+a{color:var(--acc)}.ingress{font-size:18px;color:var(--t2)}.dato{color:var(--t2);font-size:14px}
+mark{background:light-dark(#fff1b8,#5a4a00);color:inherit;padding:0 3px;border-radius:3px}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:10px 0}td,th{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}th{font-weight:700}
+.boks{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px 16px;margin:14px 0}
+.merke{font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;border:1px solid currentColor}
+footer{border-top:1px solid var(--line);padding:16px 20px;color:var(--t2);font-size:14px;text-align:center}
+.scroll{overflow-x:auto}
+</style>
+<script>try{var t=localStorage.getItem('bevilget.tema');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;}catch(e){}</script>
+</head>
+<body>
+<header><a href="./">← Bevilget</a></header>
+<main>
+<h1>Informasjonskapsler og lokal lagring</h1>
+<p class="dato">Sist oppdatert: 14. desember 2026</p>
+<p class="ingress">Bevilget bruker ingen informasjonskapsler (cookies) og ingen sporingsteknologi. Derfor ber vi heller ikke om samtykke, og det finnes ingen samtykkeboks.</p>
+
+<h2>Hva reglene sier</h2>
+<p>Etter ekomloven § 3-15 krever det samtykke å lagre eller hente informasjon på brukerens enhet, enten det skjer med informasjonskapsler eller annen teknologi som lokal lagring. Unntakene er lagring som er strengt nødvendig for å overføre kommunikasjonen, eller for å levere en tjeneste brukeren uttrykkelig har bedt om. Regelen gjelder også når informasjonen ikke er personopplysninger.</p>
+
+<h2>Hva Bevilget lagrer på enheten din</h2>
+<div class="scroll"><table><thead><tr><th>Navn</th><th>Type</th><th>Innhold</th><th>Når</th><th>Varighet</th><th>Grunnlag</th></tr></thead><tbody>
+<tr><td><code>bevilget.tema</code></td><td>Lokal lagring (localStorage)</td><td>«light» eller «dark»</td><td>Bare når du selv trykker på knappen for lys eller mørk modus. Velger du «Auto», slettes den.</td><td>Til du sletter den eller velger «Auto»</td><td>Nødvendig for å levere funksjonen du ber om (husker valget ditt). Ikke samtykkepliktig.</td></tr>
+<tr><td>Hurtigbuffer for app (service worker)</td><td>Cache Storage</td><td>Kopier av Bevilgets egne, offentlige filer (sider, skrifter, ikoner). Aldri noe du skriver inn.</td><td>Bare hvis du har installert Bevilget som app på hjemskjermen</td><td>Til neste versjon eller til appen fjernes</td><td>Nødvendig for å levere appen du har installert, også uten nett.</td></tr>
+</tbody></table></div>
+<p>I vanlig nettleser lagrer Bevilget ingen ting med mindre du velger lys eller mørk modus. Eldre versjoner lagret også tallene i husholdningssimulatoren og visningsvalg lokalt; disse slettes automatisk når du besøker siden nå.</p>
+<p>Nettleseren din kan i tillegg ha en vanlig hurtigbuffer (cache) av sider du har besøkt. Den styres av nettleseren, ikke av Bevilget.</p>
+
+<h2>Hva Bevilget ikke bruker</h2>
+<ul><li>Ingen informasjonskapsler fra Bevilget eller tredjeparter.</li><li>Ingen besøksstatistikk eller analyseverktøy (for eksempel Google Analytics eller Microsoft Clarity).</li><li>Ingen annonser, sosiale medier-knapper eller innebygde videoer.</li><li>Ingen skrifter eller skript fra andre nettsteder.</li></ul>
+<p>GitHub, som leverer siden, setter ikke informasjonskapsler på GitHub Pages-sider med egne domener så langt utgiveren har kunnet kontrollere.</p>
+
+<h2>Slik sletter du det som er lagret</h2>
+<p><button type="button" id="slett">Slett alt Bevilget har lagret i denne nettleseren</button> <span id="slettMsg" class="dato"></span></p>
+<p>Du kan også slette data for bevilget.no i nettleserens innstillinger for personvern.</p>
+<script>document.getElementById('slett').onclick=function(){var n=0;try{for(var i=localStorage.length-1;i>=0;i--){var k=localStorage.key(i);if(k&&(k.indexOf('bevilget.')===0||k==='metode-aar')){localStorage.removeItem(k);n++;}}}catch(e){}
+try{if(window.caches)caches.keys().then(function(ks){ks.forEach(function(k){if(k.indexOf('bevilget')===0)caches.delete(k);});});}catch(e){}
+try{if(navigator.serviceWorker)navigator.serviceWorker.getRegistrations().then(function(rs){rs.forEach(function(r){r.unregister();});});}catch(e){}
+delete document.documentElement.dataset.theme;document.getElementById('slettMsg').textContent='Slettet.';};</script>
+
+</main>
+<footer><a href="./">Bevilget</a> · <a href="om.html">Om Bevilget</a> · <a href="analysemetode.html">Analysemetode</a> · <a href="personvern.html">Personvern</a> · <a href="informasjonskapsler.html">Informasjonskapsler</a> · <a href="ansvar.html">Ansvar og forbehold</a></footer>
+</body>
+</html>

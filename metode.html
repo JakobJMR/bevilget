@@ -5,9 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Slik regner du ut statsbudsjettet selv</title>
 <meta name="claude:search" content="En veiledning til Bevilget som viser steg for steg hvordan man regner ut hovedtallene og postene i det norske statsbudsjettet fra Stortingets vedtatte budsjett (blå bok). Velg et år fra 2006 til 2026 og se inntekter og utgifter uten olje, overføringen fra oljefondet, kapitlene bak hver post og omregning til 2026-kroner. Siden sier også hva blå bok ikke kan svare på. Lys side i avisgrafikk-stil med stolper og tabeller.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
-<style>
+<style>@font-face{font-family:'Public Sans';font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/PublicSans.woff2) format('woff2')}
+@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:200 900;font-display:swap;src:url(fonts/SourceSerif4.woff2) format('woff2')}
+@font-face{font-family:'Schibsted Grotesk';font-style:normal;font-weight:400 900;font-display:swap;src:url(fonts/SchibstedGrotesk.woff2) format('woff2')}
+
 /* VOICE: rolig og presis, som en avisgrafikk som viser regnestykket.
    IDEA: et regneark lagt oppå blå bok: hver linje i PDF-en blir en linje i utregningen.
    PICTURE: to stolper, inntekter og utgifter uten olje, med gapet som oljefondet dekker.
@@ -173,7 +174,7 @@ const KAP=[['alderspensjon','Alderspensjon','2670'],['uføretrygd','Uføretrygd'
 const saer=i=>i.avgiftTobakkAlkohol+i.avgiftMotorvogner+i.elektrisitetsavgift+i.tollinntekter+i.andreAvgifter;
 const val=(d,k)=>k==='saer'?saer(d.i):k==='andreInntekter'?d.i.andreInntekter+d.i.forvaltningsbedrifter:d.i[k];
 $('aar').innerHTML=YS.map(y=>`<option>${y}</option>`).join('');
-let y=YS[YS.length-1];try{const s=localStorage.getItem('metode-aar');if(s&&D[s])y=s;}catch(e){}
+let y=YS[YS.length-1];try{const s=null;if(s&&D[s])y=s;}catch(e){}
 function render(){
  const d=D[y],mx=Math.max(d.ti,d.tu);$('aar').value=y;$('reg').textContent=d.r+'. Vedtatt i desember '+(y-1)+'.';
  const seg=INN.map(([k,n,,c])=>`<span style="width:${val(d,k)/d.ti*100}%;background:var(${c})" title="${esc(n)}: ${f1(val(d,k))}"></span>`).join('');
@@ -189,7 +190,7 @@ function render(){
  $('kpi').innerHTML=y==='2026'?`<b>Eksempel:</b> Velg et tidligere år øverst for å se omregningen. Alderspensjonen i 2026 er ${f1(n.u.alderspensjon)} mrd. kr, ${f0(pn)} kr per innbygger.`:
   `<b>Eksempel, alderspensjon (kap. 2670):</b> ${f1(a)} mrd. kr i ${y} × ${f1(n.k)} / ${f1(d.k)} = <b>${f1(r)} mrd. 2026-kr</b>. I 2026 er posten ${f1(n.u.alderspensjon)} mrd. kr, altså ${f1((n.u.alderspensjon/r-1)*100)} % høyere reelt. Per innbygger: ${f0(pa)} kr i ${y} mot ${f0(pn)} kr i 2026 (2026-kroner).`;
 }
-$('aar').addEventListener('change',e=>{y=e.target.value;try{localStorage.setItem('metode-aar',y);}catch(_){}render();});
+$('aar').addEventListener('change',e=>{y=e.target.value;try{void 0;}catch(_){}render();});
 render();
 }
 </script>

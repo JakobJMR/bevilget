@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Om Bevilget · Bevilget</title>
+<link rel="icon" href="icons/favicon-32.png" type="image/png" sizes="32x32">
+<style>@font-face{font-family:'Public Sans';font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/PublicSans.woff2) format('woff2')}
+@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:200 900;font-display:swap;src:url(fonts/SourceSerif4.woff2) format('woff2')}
+@font-face{font-family:'Schibsted Grotesk';font-style:normal;font-weight:400 900;font-display:swap;src:url(fonts/SchibstedGrotesk.woff2) format('woff2')}
+
+:root{color-scheme:light dark;--ink:light-dark(#10181c,#e8eef0);--t2:light-dark(#3d4a52,#b6c2c9);--bg:light-dark(#fff,#0c1417);--panel:light-dark(#f4f7f8,#13202a);--line:light-dark(#d9e1e4,#26363f);--acc:light-dark(#0a6b80,#6fc6d8)}
+html[data-theme=light]{color-scheme:light}html[data-theme=dark]{color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'Public Sans',system-ui,sans-serif}
+main{max-width:78ch;margin:0 auto;padding:20px 20px 60px}
+header{border-bottom:1px solid var(--line);padding:12px 20px}header a{color:var(--ink);text-decoration:none;font-weight:800}
+h1,h2,h3{font-family:'Source Serif 4',Georgia,serif;line-height:1.25}h1{font-size:32px;margin:18px 0 6px}h2{font-size:22px;margin:30px 0 8px}h3{font-size:18px;margin:20px 0 6px}
+a{color:var(--acc)}.ingress{font-size:18px;color:var(--t2)}.dato{color:var(--t2);font-size:14px}
+mark{background:light-dark(#fff1b8,#5a4a00);color:inherit;padding:0 3px;border-radius:3px}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:10px 0}td,th{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}th{font-weight:700}
+.boks{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px 16px;margin:14px 0}
+.merke{font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;border:1px solid currentColor}
+footer{border-top:1px solid var(--line);padding:16px 20px;color:var(--t2);font-size:14px;text-align:center}
+.scroll{overflow-x:auto}
+</style>
+<script>try{var t=localStorage.getItem('bevilget.tema');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;}catch(e){}</script>
+</head>
+<body>
+<header><a href="./">← Bevilget</a></header>
+<main>
+<h1>Om Bevilget</h1>
+<p class="ingress">Bevilget er en privat og uavhengig nettside om norske statsbudsjetter, skatter og avgifter og hva reglene betyr for husholdninger. Målet er å gjøre offentlige tall lettere å forstå og å vise hvordan resultatene er regnet ut, slik at andre kan kontrollere dem.</p>
+
+<h2>Hvem står bak</h2>
+<p>Bevilget.no drives av en privatperson som en frivillig hobby. Behandlingsansvarlig for personopplysninger er oppgitt i <a href="personvern.html">personvernerklæringen</a>.</p>
+<p>Utgiver: Bevilget.no. Kontakt: <a href="mailto:kontakt@bevilget.no">kontakt@bevilget.no</a>.</p>
+
+<h2>Uavhengighet og interesser</h2>
+<ul>
+<li>Bevilget har ingen tilknytning til Stortinget, regjeringen, departementene, politiske partier eller andre offentlige organer, og representerer ikke noen av dem.</li>
+<li>Bevilget.no har ingen inntekter, annonser, sponsorer, oppdragsgivere eller kommersielle samarbeid. Arbeidet er frivillig og ulønnet.</li>
+<li>Analysene bruker de samme reglene for alle år og alle regjeringer, og metoden er beskrevet åpent i <a href="analysemetode.html">analysemetoden</a>.</li>
+</ul>
+
+<h2>Slik er innholdet laget</h2>
+<p>Bevilget bygger på utgiverens egne analyser av statsbudsjettene i Excel gjennom flere år. Nettsiden, koden, sammenstillingen av tallene, tekstene og illustrasjonene er laget med hjelp av kunstig intelligens (KI). KI har også bistått med kvalitetssikring og retting av feil og mangler. Alt innhold er kontrollert av utgiveren før publisering.</p>
+<p>Innholdet er <b>ikke fagfellevurdert</b>, og ingen ekstern fagperson har ennå kontrollert modellene. Se <a href="#kontroll">ekstern kontroll</a> nedenfor.</p>
+<p>Innholdet er merket slik:</p>
+<ul>
+<li><span class="merke">Offisielle tall</span> tall hentet direkte fra en offentlig kilde, for eksempel blå bok, Nasjonalbudsjettet eller SSB.</li>
+<li><span class="merke">Egen beregning</span> tall Bevilget har regnet ut fra offisielle tall, for eksempel faste kroner, andeler, områder og husholdningssimulatoren.</li>
+<li><span class="merke">Automatisk generert tekst</span> tekst som et dataprogram lager fra tallene med faste regler, uten å bli skrevet for hvert enkelt år.</li>
+<li><span class="merke">Sammendrag av Nasjonalbudsjettet</span> regjeringens egen beskrivelse av året, sammenfattet med KI og kontrollert av utgiver.</li>
+</ul>
+
+<h2 id="feil">Fant du en feil?</h2>
+<p>Send e-post til <a href="mailto:kontakt@bevilget.no">kontakt@bevilget.no</a> med lenke til siden og hva som er feil, gjerne med kilde. Utgiveren svarer så snart som mulig. Vesentlige feil rettes og føres i endringsloggen nedenfor, med dato og hva som ble endret. Tidligere versjoner tas vare på.</p>
+
+<h2 id="kontroll">Ekstern kontroll</h2>
+<p>Målet er at sentrale modeller skal gjennomgås av fagpersoner, for eksempel en samfunnsøkonom, en statistiker og en person med erfaring fra offentlig budsjettering. Når det har skjedd, står det her hvem som har kontrollert hva, når, og hvilke svakheter som fortsatt finnes.</p>
+<table><thead><tr><th>Del</th><th>Kontrollert av</th><th>Dato</th><th>Merknader</th></tr></thead><tbody>
+<tr><td>Statsbudsjettene (blå bok-tall)</td><td>Utgiver, med KI-støtte. Summer stemmer med saldert budsjett.</td><td>Des. 2026</td><td>Ikke eksternt kontrollert</td></tr>
+<tr><td>Vekst mot budsjettet / endring mellom år</td><td>Utgiver, med KI-støtte</td><td>Des. 2026</td><td>Ikke eksternt kontrollert. Terskler er skjønn.</td></tr>
+<tr><td>Husholdningssimulatoren</td><td>Utgiver, mot eget regneark (skatt 2026 stemmer)</td><td>Des. 2026</td><td>Ikke eksternt kontrollert</td></tr>
+</tbody></table>
+
+<h2>Gjenbruk</h2>
+<p>Tallene fra offentlige kilder kan brukes fritt etter kildenes vilkår (blant annet <a href="https://data.norge.no/nlod/no/2.0">Norsk lisens for offentlige data (NLOD)</a> og SSBs vilkår om kildehenvisning). Bevilgets egne beregninger kan gjenbrukes med kildehenvisning til «Bevilget.no» og dato. Bevilgets egne tekster, beregninger og figurer er lisensiert under <a href="https://creativecommons.org/licenses/by/4.0/deed.no">Creative Commons Navngivelse 4.0 (CC BY 4.0)</a>. Områdeinndelingen kan lastes ned som <a href="data/omrader.json">JSON</a>.</p>
+
+<h2>Versjon og endringslogg</h2>
+<p>Gjeldende versjon: <b>v10d</b>, 14. desember 2026.</p>
+<ul>
+<li><b>v10d:</b> Juridisk og faglig gjennomgang. Skrifter lastes fra bevilget.no i stedet for Google. Simulatoren lagrer ikke lenger tallene dine. «Nedprioritert» og «Prioritert» er erstattet med presise betegnelser (vekst mot budsjettet). Terskler begrunnet og følsomhet vist. Merking av offisielle tall, egne beregninger og automatisk tekst. Nye sider om personvern, informasjonskapsler, ansvar og analysemetode.</li>
+<li><b>v10c (13.12.2026):</b> Vedtatt budsjett 2026 og rammer 2027. Ny fane Analyse.</li>
+<li><b>v10 (11.12.2026):</b> Ny forside med nøkkeltall og hendelser.</li>
+<li><b>v8 (11.12.2026):</b> Budsjettvirkning, kildeliste og områdeinndeling fra blå bok.</li>
+</ul>
+
+</main>
+<footer><a href="./">Bevilget</a> · <a href="om.html">Om Bevilget</a> · <a href="analysemetode.html">Analysemetode</a> · <a href="personvern.html">Personvern</a> · <a href="informasjonskapsler.html">Informasjonskapsler</a> · <a href="ansvar.html">Ansvar og forbehold</a></footer>
+</body>
+</html>
