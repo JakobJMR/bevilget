@@ -304,32 +304,32 @@ try{var t=localStorage.getItem('bevilget.tema');if(t==='light'||t==='dark')docum
 
 </style>
 <style>
-/* v11: Budsjettet for meg og områdekartet */
-.fm-ctl{flex-wrap:wrap;gap:10px}.fm-ctl label.f{min-width:200px}
-.fm-k{border:0;padding:0;margin:12px 0}.fm-k legend{font-weight:600;margin-bottom:6px}
-.fm-k>div{display:flex;flex-wrap:wrap;gap:8px}.fm-k label{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:6px;padding:6px 10px;cursor:pointer;font-size:15px}
-.fm-k label.off{opacity:.6;cursor:default}.fm-k small{color:var(--soft)}
-.fm-res{background:var(--acc2);padding:14px 16px;margin:14px 0;border-radius:8px;max-width:80ch}.fm-res p{margin:4px 0}
+/* v11c: Budsjettet for meg (preferanser) */
+.fm-ikke{border:2px solid var(--ink);border-radius:8px;padding:12px 16px;margin:14px 0;max-width:86ch}.fm-ikke b{display:block;font-size:17px;margin-bottom:4px}
+.fm-g{display:grid;grid-template-columns:1fr 1fr;gap:28px}@media(max-width:860px){.fm-g{grid-template-columns:1fr}}
+.fm-k h2{font-size:20px;margin:16px 0 2px}
+.fm-r{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center;padding:6px 0;border-top:1px solid var(--line)}
+.fm-r .n small{display:block;color:var(--soft);font-size:12.5px;line-height:1.35}
+.fm-seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}.fm-seg button{border:0;background:var(--bg);color:var(--ink);padding:6px 10px;font:inherit;font-size:14px;cursor:pointer}
+.fm-seg button+button{border-left:1px solid var(--line)}.fm-seg button[aria-pressed=true]{background:var(--em);color:var(--bg)}.fm-seg button.u[aria-pressed=true]{background:var(--soft);color:var(--bg)}
+@media(max-width:520px){.fm-r{grid-template-columns:1fr}.fm-seg{justify-self:start}}
+.fm-res{background:var(--acc2);padding:14px 16px;margin:14px 0;border-radius:8px;max-width:86ch}.fm-res p{margin:4px 0}
 .fm-big{font-family:"Source Serif 4",Georgia,serif;font-size:clamp(28px,4vw,40px);color:var(--emInk);line-height:1.15}
-.fm-cols{display:flex;gap:3px;height:200px;border-bottom:1px solid var(--line);position:relative;margin-top:18px}
-.fm-c{flex:1;position:relative;height:100%}.fm-c i{position:absolute;left:0;right:0;background:var(--em);opacity:.5}.fm-c i.neg{background:var(--neg)}
-.fm-c.top i{opacity:1}.fm-c.fx i{background-image:repeating-linear-gradient(45deg,transparent 0 4px,color-mix(in srgb,var(--bg) 45%,transparent) 4px 7px)}
-.fm-z{position:absolute;left:0;right:0;border-top:1px solid var(--ink)}
-.fm-yl{display:flex;gap:3px;font-size:11.5px;color:var(--soft)}.fm-yl span{flex:1;text-align:center}
-.ok-t{border-collapse:separate;border-spacing:2px;font-size:12.5px}.ok-t th{text-align:left;font-weight:500;white-space:nowrap;padding-right:8px}
-.ok-t td{min-width:38px;padding:6px 3px;text-align:center}.ok-t .ok-b td{font-weight:600}.ok-t td.ok-br{outline:2px dashed var(--ink);outline-offset:-3px}.ok-t td.ok-na{color:var(--soft)}
-@media(max-width:600px){.fm-yl span:nth-child(even){visibility:hidden}.fm-ctl label.f{min-width:0;flex:1}}
-.fm-k input{flex:none;margin:0}
-@media(max-width:600px){.fm-k>div{gap:6px}.fm-k label{font-size:13.5px;padding:4px 8px}.ok-t th[scope=row]{white-space:normal;min-width:120px}}
+.fm-mx{border-collapse:separate;border-spacing:2px;font-size:12.5px}.fm-mx th{font-weight:500;text-align:left;white-space:nowrap;padding-right:8px}.fm-mx thead th{text-align:center;padding:0 2px}
+.fm-mx td{min-width:32px;height:28px;text-align:center;border-radius:3px}.fm-mx td.j{background:color-mix(in srgb,var(--em) 75%,var(--bg));color:var(--bg)}
+.fm-mx td.m{background:color-mix(in srgb,var(--neg) 70%,var(--bg));color:var(--bg)}.fm-mx td.z{background:var(--panel);color:var(--soft)}.fm-mx td.b{outline:2px dashed var(--ink);outline-offset:-3px}
+.fm-mx tr.sum td{font-weight:700}.fm-mx th.top{color:var(--emInk);font-weight:700}
+.fm-mx td{position:relative}.sr{position:absolute;left:0;top:0;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
 </style>
+<style>.kvc{display:inline-flex;flex-wrap:wrap;gap:6px;align-self:flex-end}</style>
 </head>
 <body>
 <header class="top"><div class="in"><a class="brand" href="#forside"><b>Bevilget</b><span class="bs">statsbudsjettet</span></a><div class="hv"><div class="vis" role="group" aria-label="Lesemåte"><button type="button" class="small" data-vis="enkel" aria-pressed="true" title="Enkel visning">Enkel</button><button type="button" class="small" data-vis="fag" aria-pressed="false" title="Fagvisning: kapitler, løpende kroner, sitater og CSV">Fag</button></div><button type="button" class="small" id="temaBtn" aria-label="Bytt mellom lys og mørk modus" title="Lys eller mørk modus"><span aria-hidden="true">◐</span><span class="tl"> Auto</span></button>
 <details class="meny" id="meny"><summary class="btn small" aria-label="Utvidet meny"><span aria-hidden="true">☰</span><span class="tl">&nbsp;Meny</span></summary>
-<div class="menyliste mny" role="menu"><div class="mgr" role="group" aria-label="Hvor går pengene?"><p class="mg" aria-hidden="true">Hvor går pengene?</p><a role="menuitem" href="#budsjett">Statsbudsjettet</a><a role="menuitem" href="#finn">Finn en post <span class=nyt>Ny</span></a><a role="menuitem" href="#briefark">Faktaark per område <span class=nyt>Ny</span></a><a role="menuitem" href="#kommuner">Kommunene og rammetilskuddet</a><a role="menuitem" href="#oversikt">Alle budsjettene, 2006–2027</a><a role="menuitem" href="#sammenlign">Budsjett mot budsjett</a><a role="menuitem" href="#omrader">Utvalgte områder over tid</a><a role="menuitem" href="#offentlig">Hele offentlig sektor</a></div><div class="mgr" role="group" aria-label="Hvor kommer pengene fra?"><p class="mg" aria-hidden="true">Hvor kommer pengene fra?</p><a role="menuitem" href="#trykk">Skatte- og avgiftstrykket</a><a role="menuitem" href="#satser">Satser år for år</a><a role="menuitem" href="#olje">Oljepengebruken</a><a role="menuitem" href="#bompenger">Bompenger og bilavgifter</a></div><div class="mgr" role="group" aria-label="Hva betyr det for meg?"><p class="mg" aria-hidden="true">Hva betyr det for meg?</p><a role="menuitem" href="#husholdning">Min husholdning</a><a role="menuitem" href="#fellesskap">Hva betaler vi, og hva får vi tilbake?</a><a role="menuitem" href="#virkning">Hva endret budsjettet for oss?</a><a role="menuitem" href="#formeg">Budsjettet for meg</a><a role="menuitem" href="#regler">Sammenlign regelsett</a><a role="menuitem" href="#aar">År for år</a><a role="menuitem" href="#mnd">Månedsbudsjettet</a><a role="menuitem" href="#rente">Renta</a></div><div class="mgr" role="group" aria-label="Hva har endret seg?"><p class="mg" aria-hidden="true">Hva har endret seg?</p><a role="menuitem" href="#analyser">Analyse</a><a role="menuitem" href="#prioritet">Hvordan endret områdene seg?</a><a role="menuitem" href="#nedprioritert">Vekst mot budsjettet</a><a role="menuitem" href="#omradekart">Områdekart</a><a role="menuitem" href="#forklaring">Politikk eller ikke?</a></div><div class="mgr" role="group" aria-label="Kan jeg stole på tallene?"><p class="mg" aria-hidden="true">Kan jeg stole på tallene?</p><a role="menuitem" href="#om">Om tallene</a><a role="menuitem" href="#ordliste">Ordliste <span class=nyt>Ny</span></a><a role="menuitem" href="#apnedata">Åpne data <span class=nyt>Ny</span></a><a role="menuitem" href="#kilder">Kildeliste (APA 7)</a><a role="menuitem" href="metode.html">Slik regner du ut statsbudsjettet selv</a><a role="menuitem" href="analysemetode.html">Analysemetode og terskler</a><a role="menuitem" href="om.html">Om Bevilget</a><a role="menuitem" href="ansvar.html">Ansvar og forbehold</a><a role="menuitem" href="personvern.html">Personvern og informasjonskapsler</a><a role="menuitem" href="gammel.html">Vis gammel versjon</a></div></div></details></div>
+<div class="menyliste mny" role="menu"><div class="mgr" role="group" aria-label="Hvor går pengene?"><p class="mg" aria-hidden="true">Hvor går pengene?</p><a role="menuitem" href="#budsjett">Statsbudsjettet</a><a role="menuitem" href="#finn">Finn en post <span class=nyt>Ny</span></a><a role="menuitem" href="#briefark">Faktaark per område <span class=nyt>Ny</span></a><a role="menuitem" href="#kommuner">Kommunene og rammetilskuddet</a><a role="menuitem" href="#oversikt">Alle budsjettene, 2006–2027</a><a role="menuitem" href="#sammenlign">Budsjett mot budsjett</a><a role="menuitem" href="#omrader">Utvalgte områder over tid</a><a role="menuitem" href="#offentlig">Hele offentlig sektor</a></div><div class="mgr" role="group" aria-label="Hvor kommer pengene fra?"><p class="mg" aria-hidden="true">Hvor kommer pengene fra?</p><a role="menuitem" href="#trykk">Skatte- og avgiftstrykket</a><a role="menuitem" href="#satser">Satser år for år</a><a role="menuitem" href="#olje">Oljepengebruken</a><a role="menuitem" href="#bompenger">Bompenger og bilavgifter</a></div><div class="mgr" role="group" aria-label="Hva betyr det for meg?"><p class="mg" aria-hidden="true">Hva betyr det for meg?</p><a role="menuitem" href="#husholdning">Min husholdning</a><a role="menuitem" href="#fellesskap">Hva betaler vi, og hva får vi tilbake?</a><a role="menuitem" href="#virkning">Hva endret budsjettet for oss?</a><a role="menuitem" href="#regler">Sammenlign regelsett</a><a role="menuitem" href="#aar">År for år</a><a role="menuitem" href="#mnd">Månedsbudsjettet</a><a role="menuitem" href="#rente">Renta</a></div><div class="mgr" role="group" aria-label="Hva har endret seg?"><p class="mg" aria-hidden="true">Hva har endret seg?</p><a role="menuitem" href="#analyser">Analyse</a><a role="menuitem" href="#prioritet">Hvordan endret områdene seg?</a><a role="menuitem" href="#nedprioritert">Vekst mot budsjettet</a><a role="menuitem" href="#formeg">Budsjettet for meg</a><a role="menuitem" href="#forklaring">Politikk eller ikke?</a></div><div class="mgr" role="group" aria-label="Kan jeg stole på tallene?"><p class="mg" aria-hidden="true">Kan jeg stole på tallene?</p><a role="menuitem" href="#om">Om tallene</a><a role="menuitem" href="#ordliste">Ordliste <span class=nyt>Ny</span></a><a role="menuitem" href="#apnedata">Åpne data <span class=nyt>Ny</span></a><a role="menuitem" href="#kilder">Kildeliste (APA 7)</a><a role="menuitem" href="metode.html">Slik regner du ut statsbudsjettet selv</a><a role="menuitem" href="analysemetode.html">Analysemetode og terskler</a><a role="menuitem" href="om.html">Om Bevilget</a><a role="menuitem" href="ansvar.html">Ansvar og forbehold</a><a role="menuitem" href="personvern.html">Personvern og informasjonskapsler</a><a role="menuitem" href="gammel.html">Vis gammel versjon</a></div></div></details></div>
 
-<nav class="tabs" aria-label="Hovedmeny"><a href="#forside" data-v="v-forside" data-vs="v-forside" data-q="hjem"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v9H4z"/></svg><span class="lg">Forside</span><span class="sm">Forside</span></a><a href="#budsjett" data-v="v-budsjett" data-vs="v-budsjett v-finn v-brief" data-q="utg"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="14" height="4" rx="1"/><rect x="3" y="14" width="18" height="4" rx="1"/></svg><span class="lg">Hvor går pengene?</span><span class="sm">Utgifter</span></a><a href="#trykk" data-v="v-trykk" data-vs="v-trykk" data-q="inn"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="3,8 9,12 14,10 21,16" fill="none" stroke-width="2.2"/></svg><span class="lg">Hvor kommer pengene fra?</span><span class="sm">Inntekter</span></a><a href="#husholdning" data-v="v-husholdning" data-vs="v-husholdning" data-q="meg"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7z"/></svg><span class="lg">Hva betyr det for meg?</span><span class="sm">For meg</span></a><a href="#analyser" data-v="v-analyse" data-vs="v-analyse v-prioritet v-nedprio" data-q="endr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17 10 11l4 4 6-7" fill="none" stroke-width="2.4"/><path d="M15 8h5v5" fill="none" stroke-width="2.4"/></svg><span class="lg">Hva har endret seg?</span><span class="sm">Endring</span></a><a href="#om" data-v="v-om" data-vs="v-om v-kilder v-ordliste v-apnedata" data-q="tall"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke-width="2.2"/><rect x="11" y="10" width="2" height="7"/><rect x="11" y="6.5" width="2" height="2"/></svg><span class="lg">Kan jeg stole på tallene?</span><span class="sm">Tallene</span></a></nav></div></header>
+<nav class="tabs" aria-label="Hovedmeny"><a href="#forside" data-v="v-forside" data-vs="v-forside" data-q="hjem"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v9H4z"/></svg><span class="lg">Forside</span><span class="sm">Forside</span></a><a href="#budsjett" data-v="v-budsjett" data-vs="v-budsjett v-finn v-brief" data-q="utg"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="14" height="4" rx="1"/><rect x="3" y="14" width="18" height="4" rx="1"/></svg><span class="lg">Hvor går pengene?</span><span class="sm">Utgifter</span></a><a href="#trykk" data-v="v-trykk" data-vs="v-trykk" data-q="inn"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="3,8 9,12 14,10 21,16" fill="none" stroke-width="2.2"/></svg><span class="lg">Hvor kommer pengene fra?</span><span class="sm">Inntekter</span></a><a href="#husholdning" data-v="v-husholdning" data-vs="v-husholdning" data-q="meg"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7z"/></svg><span class="lg">Hva betyr det for meg?</span><span class="sm">For meg</span></a><a href="#analyser" data-v="v-analyse" data-vs="v-analyse v-prioritet v-nedprio v-formeg" data-q="endr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17 10 11l4 4 6-7" fill="none" stroke-width="2.4"/><path d="M15 8h5v5" fill="none" stroke-width="2.4"/></svg><span class="lg">Hva har endret seg?</span><span class="sm">Endring</span></a><a href="#om" data-v="v-om" data-vs="v-om v-kilder v-ordliste v-apnedata" data-q="tall"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke-width="2.2"/><rect x="11" y="10" width="2" height="7"/><rect x="11" y="6.5" width="2" height="2"/></svg><span class="lg">Kan jeg stole på tallene?</span><span class="sm">Tallene</span></a></nav></div></header>
 
 <div class="view" id="v-forside">
 <section class="band intro" aria-labelledby="introH" style="padding-top:18px;padding-bottom:18px;background:var(--panel);border-bottom:1px solid var(--line)"><div class="in">
@@ -350,7 +350,7 @@ try{var t=localStorage.getItem('bevilget.tema');if(t==='light'||t==='dark')docum
 <div class="kf" id="fKf"></div>
 <p class="src"><b>Alle kroner er 2026-kroner</b>, justert med SSBs konsumprisindeks. <b>Kilde:</b> <span id="fSrc"></span></p>
 </div></section>
-<section class="band spm" aria-labelledby="spmH"><div class="in"><h2 id="spmH">Hva lurer du på?</h2><form class="finnf" id="fFinn" role="search"><label for="fFinnQ">Finn en post i statsbudsjettet</label><div class="finnr"><input id="fFinnQ" type="search" placeholder="For eksempel barnehage, Enova, politi" autocomplete="off"><button type="submit">Søk</button></div></form><div class="spmg"><div class="spmk"><h3>Hvor går pengene?</h3><p>Pensjoner, sykehus, kommunene og resten, år for år.</p><ul><li><a href="#budsjett">Statsbudsjettet</a></li><li><a href="#finn">Finn en post</a></li><li><a href="#briefark">Faktaark per område</a></li><li><a href="#kommuner">Kommunene og rammetilskuddet</a></li></ul></div><div class="spmk"><h3>Hvor kommer pengene fra?</h3><p>Skatter, avgifter og oljefondet.</p><ul><li><a href="#trykk">Skatte- og avgiftstrykket</a></li><li><a href="#satser">Satser år for år</a></li><li><a href="#olje">Oljepengebruken</a></li><li><a href="#bompenger">Bompenger og bilavgifter</a></li></ul></div><div class="spmk"><h3>Hva betyr det for meg?</h3><p>Skatt, stønader og tjenester for en husholdning som din.</p><ul><li><a href="#husholdning">Min husholdning</a></li><li><a href="#fellesskap">Hva betaler vi, og hva får vi tilbake?</a></li><li><a href="#virkning">Hva endret budsjettet for oss?</a></li><li><a href="#formeg">Budsjettet for meg</a></li></ul></div><div class="spmk"><h3>Hva har endret seg?</h3><p>Hvilke områder som vokser mer eller mindre enn budsjettet.</p><ul><li><a href="#analyser">Analyse</a></li><li><a href="#prioritet">Hvordan endret områdene seg?</a></li><li><a href="#nedprioritert">Vekst mot budsjettet</a></li><li><a href="#omradekart">Områdekart</a></li></ul></div><div class="spmk"><h3>Kan jeg stole på tallene?</h3><p>Kilder, metode, ordforklaringer og åpne data.</p><ul><li><a href="#om">Om tallene</a></li><li><a href="#ordliste">Ordliste</a></li><li><a href="#apnedata">Åpne data</a></li><li><a href="#kilder">Kildeliste (APA 7)</a></li></ul></div></div></div></section><section class="band" style="background:var(--panel)"><div class="in g3">
+<section class="band spm" aria-labelledby="spmH"><div class="in"><h2 id="spmH">Hva lurer du på?</h2><form class="finnf" id="fFinn" role="search"><label for="fFinnQ">Finn en post i statsbudsjettet</label><div class="finnr"><input id="fFinnQ" type="search" placeholder="For eksempel barnehage, Enova, politi" autocomplete="off"><button type="submit">Søk</button></div></form><div class="spmg"><div class="spmk"><h3>Hvor går pengene?</h3><p>Pensjoner, sykehus, kommunene og resten, år for år.</p><ul><li><a href="#budsjett">Statsbudsjettet</a></li><li><a href="#finn">Finn en post</a></li><li><a href="#briefark">Faktaark per område</a></li><li><a href="#kommuner">Kommunene og rammetilskuddet</a></li></ul></div><div class="spmk"><h3>Hvor kommer pengene fra?</h3><p>Skatter, avgifter og oljefondet.</p><ul><li><a href="#trykk">Skatte- og avgiftstrykket</a></li><li><a href="#satser">Satser år for år</a></li><li><a href="#olje">Oljepengebruken</a></li><li><a href="#bompenger">Bompenger og bilavgifter</a></li></ul></div><div class="spmk"><h3>Hva betyr det for meg?</h3><p>Skatt, stønader og tjenester for en husholdning som din.</p><ul><li><a href="#husholdning">Min husholdning</a></li><li><a href="#fellesskap">Hva betaler vi, og hva får vi tilbake?</a></li><li><a href="#virkning">Hva endret budsjettet for oss?</a></li><li><a href="#regler">Sammenlign regelsett</a></li></ul></div><div class="spmk"><h3>Hva har endret seg?</h3><p>Hvilke områder som vokser mer eller mindre enn budsjettet.</p><ul><li><a href="#analyser">Analyse</a></li><li><a href="#prioritet">Hvordan endret områdene seg?</a></li><li><a href="#nedprioritert">Vekst mot budsjettet</a></li><li><a href="#formeg">Budsjettet for meg</a></li></ul></div><div class="spmk"><h3>Kan jeg stole på tallene?</h3><p>Kilder, metode, ordforklaringer og åpne data.</p><ul><li><a href="#om">Om tallene</a></li><li><a href="#ordliste">Ordliste</a></li><li><a href="#apnedata">Åpne data</a></li><li><a href="#kilder">Kildeliste (APA 7)</a></li></ul></div></div></div></section><section class="band" style="background:var(--panel)"><div class="in g3">
 <div><h3>Les slik</h3><div class="callout"><p>Gapet mellom utgifter og inntekter utenom olje heter oljekorrigert underskudd. Det dekkes av fondet. Handlingsregelen sier at bruken over tid skal følge forventet avkastning, om lag 3 %.</p></div></div>
 <div><h3>Hva sier Nasjonalbudsjettet?</h3><div class="callout"><p id="fNB"></p></div><p class="src" id="fNBk"></p></div>
 <div><h3>Hva endret Stortinget?</h3><div class="callout"><p id="fSt"></p></div><a class="vbtn" href="#budsjett">Se alle budsjettene</a></div>
@@ -434,9 +434,10 @@ try{var t=localStorage.getItem('bevilget.tema');if(t==='light'||t==='dark')docum
 <section class="band alt" id="sammenlign"><div class="in">
 <h2>Budsjett mot budsjett</h2>
 <p class="lede">Velg to år. Med 2026-kroner blir begge årene regnet om med SSBs KPI, slik at endringen er reell. Med «Vedtatt av Stortinget» kan alle år fra 2006 til 2026 sammenlignes post for post. Regjeringens forslag har poster bare for 2013 og 2016–2027.</p>
-<div class="toggles"><label class="f" style="width:130px">Fra år<select id="cA"></select></label><label class="f" style="width:130px">Til år<select id="cB"></select></label><span class="note" id="cNote"></span></div>
+<div class="toggles"><label class="f" style="width:130px">Fra år<select id="cA"></select></label><label class="f" style="width:130px">Til år<select id="cB"></select></label><span class="kvc" role="group" aria-label="Kronevisning i sammenligningen"><button class="small" data-kv="real">2026-kroner (KPI)</button><button class="small" data-kv="cap">Per innbygger</button><button class="small" data-kv="nom">Løpende kroner</button></span><span class="note" id="cNote"></span></div>
 <div class="scroll"><table id="ctab" class="ctab"></table></div>
 <p class="note" id="cMerk"></p>
+<p class="note" id="cRegler">Hva regelendringene i ett budsjett betyr: <a href="#virkning">Hva endret budsjettet for oss?</a> og <a href="#formeg">Budsjettet for meg</a>. Skatt som andel av økonomien: <a href="#trykk">Hvor kommer pengene fra?</a> Satsene år for år: <a href="#satser">Skattesatser</a>.</p>
 <p><button class="small" data-del="#sammenlign">Kopier lenke til sammenligningen</button></p>
 </div></section>
 
@@ -504,7 +505,7 @@ try{var t=localStorage.getItem('bevilget.tema');if(t==='light'||t==='dark')docum
 </div>
 
 <div class="view" id="v-husholdning" hidden><section class="band" style="padding-bottom:0"><div class="in"><nav class="subnav" aria-label="Analyse"><a href="#analyser" class="sl">Analyse:</a><a href="#prioritet">Endring mellom år</a><a href="#nedprioritert">Vekst mot budsjettet</a><a href="#husholdning" aria-current="page">Husholdning</a></nav></div></section><section class="band f3" data-f3="v-husholdning"><div class="in"><p class="f3k"><b>Kort fortalt:</b> Her ser du hva skatte- og stønadsreglene hvert år betyr for en husholdning som din.</p><details><summary>Mer forklaring</summary><p>Velg en ferdig husholdning eller legg inn din egen. Siden regner ut skatt, avgifter, barnetrygd, barnehagepris og andre regler for hvert år, og viser hva som er igjen. Den viser også hva husholdningen får tilbake i form av tjenester.</p></details><details><summary>Slik er det regnet</summary><p>Beregningen bruker hvert års satser fra skatte- og avgiftsvedtakene og kjente priser. Det er en forenklet modell, og antakelsene står under «Kilder og metode». Tallene du legger inn, lagres ikke og sendes ingen steder.</p></details></div></section>
-<nav class="sub scroll band" aria-label="Husholdningen"><a href="#husholdning">Simulator</a><a href="#rente">Rente</a><a href="#mnd">Månedsbudsjett</a><a href="#fellesskap">Fellesskapet</a><a href="#regler">Regelsett</a><a href="#forklaring">Politikk eller ikke?</a><a href="#virkning">Budsjettvirkning</a><a href="#formeg">Budsjettet for meg</a><a href="#aar">År for år</a><a href="#hkilder">Kilder</a></nav>
+<nav class="sub scroll band" aria-label="Husholdningen"><a href="#husholdning">Simulator</a><a href="#rente">Rente</a><a href="#mnd">Månedsbudsjett</a><a href="#fellesskap">Fellesskapet</a><a href="#regler">Regelsett</a><a href="#forklaring">Politikk eller ikke?</a><a href="#virkning">Budsjettvirkning</a><a href="#aar">År for år</a><a href="#hkilder">Kilder</a></nav>
 
 <section class="band" id="husholdning"><div class="in">
 <h1 id="htitle">Hva sitter husholdningen igjen med, år for år?</h1>
@@ -639,28 +640,6 @@ try{var t=localStorage.getItem('bevilget.tema');if(t==='light'||t==='dark')docum
 </ul></details>
 </div></section>
 
-<section class="band" id="formeg"><div class="in">
-<h2>Budsjettet for meg</h2>
-<p class="lede">Velg hvilke regler som betyr mest for deg. Da ser du hvilke statsbudsjetter som ga mest og minst til husholdningen, målt mot at fjorårets regler hadde blitt videreført.</p>
-<div class="merker"><span class="merke m-off">Satser: offisielle tall (Prop. 1 LS)</span><span class="merke m-egen">Egen beregning</span><span class="merke m-auto">Automatisk tekst</span></div>
-<div class="toggles fm-ctl"><label class="f">Husholdning<select id="fmHH"></select></label>
-<label class="f">Mål<select id="fmMaal"><option value="E">Endring fra året før</option><option value="N">Nivå, lønnsjustert</option></select></label></div>
-<fieldset class="fm-k"><legend>Hva betyr mest for deg?</legend><div id="fmKomp"></div></fieldset>
-<div class="fm-res" id="fmRes" aria-live="polite"></div>
-<div class="fm-cols" id="fmCols" role="img" aria-label="Søylediagram per budsjettår"></div>
-<div class="fm-yl" id="fmYl" aria-hidden="true"></div>
-<p class="note" id="fmNote"></p>
-<details class="kd"><summary>Hele rangeringen</summary><div class="scroll"><table id="fmTab"></table></div></details>
-<div class="les"><b>Les slik</b>Hvert budsjett sammenlignes med at fjorårets regler hadde blitt videreført, med skattegrenser oppjustert for anslått lønnsvekst og kronebeløp for anslått prisvekst, slik Finansdepartementet gjør. Da måles det budsjettet faktisk endret, ikke at lønningene eller prisene steg. Svaret sier hva reglene du valgte betyr for denne husholdningen. Det sier ikke hvilket budsjett som var best. Budsjettet vedtas av Stortinget, ofte etter forlik mellom flere partier.</div>
-<p>Vil du heller se hvilke områder staten brukte mer eller mindre på? Se <a href="#omradekart">områdekartet</a>.</p>
-<details class="kd"><summary>Slik er det regnet</summary><ul class="k">
-<li>Samme regnemotor som «Hva endret budsjettet for oss?». Skatt, stønader, barnehagepris og avgifter regnes med årets regler og med fjorårets regler ført fram med anslagene i Nasjonalbudsjettet. Forskjellen er budsjettets virkning.</li>
-<li>Endring vises i 2026-kroner (KPI). Nivå viser hva reglene ga eller kostet hvert år, regnet om med lønnsveksten, slik at et år med høyere lønn ikke ser ut som politikk.</li>
-<li>Formuesskatt og utbytteskatt regnes bare for husholdningen i simulatoren, og bare når du har lagt inn formue der. Finansdepartementet fører bunnfradraget fram med forventet formuesvekst. Her føres det fram med prisveksten, fordi formuen i simulatoren følger prisene. Dette er en forenkling.</li>
-<li>Midlertidige ordninger som strømstøtten 2022–2023 og koronatiltakene 2020–2021 er ikke med. 2027 bygger på forslaget og budsjettforliket. Statisk beregning, uten atferdsendringer.</li>
-<li>Er forskjellen mellom de to øverste årene under 1 000 kr, står det at årene er omtrent like. Ingenting du velger her, lagres.</li></ul></details>
-</div></section>
-
 <section class="band" id="aar"><div class="in">
 <h2>År for år</h2>
 <p class="lede" id="aarLede"></p>
@@ -693,7 +672,7 @@ try{var t=localStorage.getItem('bevilget.tema');if(t==='light'||t==='dark')docum
 </div>
 
 <div class="view" id="v-prioritet" hidden>
-<section class="band" id="prioritet"><div class="in"><nav class="subnav" aria-label="Analyse"><a href="#analyser" class="sl">Analyse:</a><a href="#prioritet" aria-current="page">Endring mellom år</a><a href="#nedprioritert">Vekst mot budsjettet</a><a href="#husholdning">Husholdning</a></nav>
+<section class="band" id="prioritet"><div class="in"><nav class="subnav" aria-label="Analyse"><a href="#analyser" class="sl">Analyse:</a><a href="#prioritet" aria-current="page">Endring mellom år</a><a href="#nedprioritert">Vekst mot budsjettet</a><a href="#husholdning">Husholdning</a><a href="#formeg">Budsjettet for meg</a></nav>
 <h1 id="pT">Hvordan endret områdene seg?</h1>
 <p class="lede" id="pLede"></p>
 <div class="toggles">
@@ -725,7 +704,7 @@ try{var t=localStorage.getItem('bevilget.tema');if(t==='light'||t==='dark')docum
 </div></section></div>
 <div class="view" id="v-analyse" hidden>
 <section class="band" id="analyser"><div class="in">
-<nav class="subnav" aria-label="Analyse"><a href="#analyser" class="sl">Analyse:</a><a href="#prioritet">Endring mellom år</a><a href="#nedprioritert">Vekst mot budsjettet</a><a href="#husholdning">Husholdning</a></nav>
+<nav class="subnav" aria-label="Analyse"><a href="#analyser" class="sl">Analyse:</a><a href="#prioritet">Endring mellom år</a><a href="#nedprioritert">Vekst mot budsjettet</a><a href="#husholdning">Husholdning</a><a href="#formeg">Budsjettet for meg</a></nav>
 <h1>Analyse</h1>
 <p class="lede">Tre måter å lese budsjettet på: hvordan områdene endrer seg mellom to år, hvilke områder som vokser mer eller mindre enn budsjettet som helhet, og hva reglene betyr for en husholdning. Alt her er egne beregninger av offentlige tall.</p>
 <div class="tema avalg">
@@ -736,7 +715,7 @@ try{var t=localStorage.getItem('bevilget.tema');if(t==='light'||t==='dark')docum
 </div></section><section class="band f3" data-f3="v-analyse"><div class="in"><p class="f3k"><b>Kort fortalt:</b> Her ser du hvilke områder som har fått mer eller mindre penger over tid, sammenlignet med budsjettet som helhet.</p><details><summary>Mer forklaring</summary><p>Et område som vokser mindre enn budsjettet, får en mindre del av kaken, selv om det kan få flere kroner. Endringer kan skyldes politikk, men også at oppgaver flyttes mellom kapitler, at regelstyrte ordninger som pensjon vokser, eller engangshendelser. Teksten sier hva tallene viser, ikke hvorfor.</p></details><details><summary>Slik er det regnet</summary><p>Kapitlene i blå bok er gruppert i faste områder og regnet om til faste kroner. Tersklene for hva teksten nevner, står i <a href="analysemetode.html">analysemetoden</a>.</p></details></div></section></div>
 <div class="view" id="v-nedprio" hidden>
 <section class="band" id="nedprioritert"><div class="in">
-<nav class="subnav" aria-label="Analyse"><a href="#analyser" class="sl">Analyse:</a><a href="#prioritet">Endring mellom år</a><a href="#nedprioritert" aria-current="page">Vekst mot budsjettet</a><a href="#husholdning">Husholdning</a></nav>
+<nav class="subnav" aria-label="Analyse"><a href="#analyser" class="sl">Analyse:</a><a href="#prioritet">Endring mellom år</a><a href="#nedprioritert" aria-current="page">Vekst mot budsjettet</a><a href="#husholdning">Husholdning</a><a href="#formeg">Budsjettet for meg</a></nav>
 <h1 id="nT">Hvilke områder vokser mindre enn budsjettet?</h1>
 <p class="lede">Her ser du hvilke områder som vokste mer og mindre enn statens samlede utgifter i det valgte året, målt i faste kroner. Et område kan vokse mindre enn budsjettet og likevel få flere kroner. Analysen viser bare relativ budsjettvekst. Den sier ikke noe om behov, kvalitet eller om noen har ment å prioritere området ned.</p>
 <p class="merker"><span class="merke m-off">Offisielle tall: blå bok</span><span class="merke m-egen">Egen beregning</span><span class="merke m-auto">Automatisk generert tekst</span></p>
@@ -780,16 +759,30 @@ Antall tilfeller av «lavere vekst enn budsjettet» varierer altså fra 41 til 1
 <li><b>Automatisk tekst:</b> teksten over lages av et dataprogram med de samme reglene for alle år. Den er ikke skrevet for hvert enkelt år og tar ikke stilling til om prioriteringene er riktige. Programmet er laget med hjelp av KI og kontrollert av utgiveren.</li>
 </ul></details>
 
-</div></section><section class="band" id="omradekart"><div class="in">
-<h2>Områdekart: vokste området mer eller mindre enn budsjettet?</h2>
-<p class="lede">Velg områdene som betyr mest for deg. Hvert felt viser hvor mange prosentpoeng området vokste mer (petrol) eller mindre (brun) enn statens samlede utgifter det året, i faste kroner. Militær støtte til Ukraina er holdt utenfor begge deler.</p>
-<div class="merker"><span class="merke m-off">Offisielle tall: blå bok</span><span class="merke m-egen">Egen beregning: faste kroner, avvik fra budsjettet</span></div>
-<fieldset class="fm-k"><legend>Områder</legend><div id="okKomp"></div></fieldset>
-<div class="scroll"><table class="ok-t" id="okTab"></table></div>
-<p class="note" id="okNote"></p>
-<div class="les"><b>Hvorfor ingen samlet poengsum?</b>Hvis du både vil ha mer til forsvar og mer til barnehage, finnes det ingen nøytral måte å avgjøre hvor mange kroner forsvar er verdt mot barnehage. Kartet viser mønsteret og lar deg selv vurdere. Stiplet ramme betyr at området endret seg over 30 % på ett år, som ofte er et brudd i serien.</div>
-</div></section>
-</div>
+</div></section></div>
+<div class="view" id="v-formeg" hidden><section class="band" id="formeg"><div class="in">
+<nav class="subnav" aria-label="Analyse"><a href="#analyser" class="sl">Analyse:</a><a href="#prioritet">Endring mellom år</a><a href="#nedprioritert">Vekst mot budsjettet</a><a href="#husholdning">Husholdning</a><a href="#formeg" aria-current="page">Budsjettet for meg</a></nav>
+<h1>Budsjettet for meg</h1>
+<p class="lede">Velg hva du vil ha mer eller mindre av, eller høyere eller lavere. Siden viser hvilke vedtatte statsbudsjetter som flyttet tallene i din retning, og hvilke som flyttet dem mot.</p>
+<div class="merker"><span class="merke m-off">Offisielle tall: blå bok og vedtatte satser</span><span class="merke m-egen">Egen beregning: åpne målestokker</span><span class="merke m-auto">Automatisk tekst</span></div>
+<div class="fm-ikke"><b>Dette er ikke en valgomat.</b> Siden sier ikke hvilket parti eller hvilken regjering du er enig med, og den gir ingen råd om hva du bør stemme. Den viser bare hva som faktisk ble prioritert i budsjettene Stortinget vedtok, målt mot valgene du gjør her. Partienes forslag og løfter er ikke med. Et budsjett vedtas ofte etter forlik mellom flere partier, så et år er ikke én regjerings verk.</div>
+<div class="fm-g"><div class="fm-k"><h2>Hvor pengene går</h2><p class="note">Mer eller mindre enn statens utgifter ellers vokste, i faste kroner.</p><div id="fmU"></div></div>
+<div class="fm-k"><h2>Skatter, avgifter og stønader</h2><p class="note">Høyere eller lavere enn om fjorårets regler hadde blitt videreført.</p><div id="fmR"></div></div></div>
+<p><button type="button" class="small" id="fmNull">Nullstill alle</button> <span class="note">Ingen tema er valgt på forhånd. Ingenting du velger, lagres eller sendes.</span></p>
+<div class="fm-res" id="fmRes" aria-live="polite"></div>
+<h2>Alle budsjettene, tema for tema</h2>
+<p class="note">✓ = budsjettet flyttet tallet i din retning. ✗ = mot. · = omtrent uendret (innenfor terskelen). Tomt felt = ingen tall det året. Stiplet ramme = over 30 % endring på ett år, ofte et brudd i serien. Hold musepekeren over et felt for å se tallet.</p>
+<div class="scroll"><table class="fm-mx" id="fmMx"></table></div>
+<div class="les"><b>Les slik</b>Hvert felt sier bare om det vedtatte budsjettet det året flyttet tallet i den retningen du valgte. Det sier ikke om nivået var høyt eller lavt, og temaene veies ikke mot hverandre. Alle temaene teller likt.</div>
+<details class="kd"><summary><h2 style="display:inline;margin:0">Målestokkene</h2></summary><div class="scroll"><table id="fmMaal"></table></div></details>
+<details class="kd"><summary>Slik er det regnet</summary><ul class="k">
+<li>Utgiftsområdene er Stortingets vedtatte budsjett fra blå bok 2006–2026, gruppert i faste områder og regnet om med KPI. Vekst i området sammenlignes med veksten i statens samlede utgifter. Militær støtte til Ukraina er holdt utenfor begge deler.</li>
+<li>Skatter, avgifter og stønader er vedtatte satser for 2009–2026. Hvert år sammenlignes med fjorårets regler ført fram med Finansdepartementets anslag for lønns- og prisvekst (referansesystemet). Da måles det budsjettet endret, ikke at lønninger og priser steg.</li>
+<li>Formuesskatten måles på en tenkt nettoformue på 20 mill. 2026-kroner i bankinnskudd for én person. Det er satsene og bunnfradraget som måles, ikke noens egen formue. Finansdepartementet fører bunnfradraget fram med forventet formuesvekst; her brukes prisveksten.</li>
+<li>Skatt på lønn måles for husholdningen «Enslig». Barnetrygd, kontantstøtte og barnehagepris måles for «Par med små barn».</li>
+<li>Kriseårene 2009 og 2020–2021 gjorde budsjettet stort, så de fleste områdene ser ut til å vokse mindre enn budsjettet de årene. Barnehage, skole og eldreomsorg betales mest av kommunene gjennom rammetilskuddet. 2027 kommer med når blå bok 2027 er lest inn.</li></ul></details>
+</div></section></div>
+
 <div class="view" id="v-finn" hidden><section class="band" id="finn"><div class="in"><h1>Finn en post i statsbudsjettet</h1><p class="lede">Søk med vanlige ord. Søket går gjennom alle kapitlene i Stortingets vedtatte budsjetter fra 2006 til 2026.</p><form class="finnf" id="finnF" role="search"><label for="finnQ">Hva leter du etter?</label><div class="finnr"><input id="finnQ" type="search" placeholder="For eksempel barnehage, sfo, Enova, politi, 1428" autocomplete="off"><button type="submit">Søk</button></div></form><p class="forslag" id="finnForslag"></p><div id="finnInfo"></div><div id="finnRes" class="fkg"></div><div class="les"><b>Les slik</b>Beløpet for et kapittel er summen av postene under 90, altså utgiftene uten utlån og avdrag, slik Bevilget regner ellers. Kapitler kan ha byttet nummer eller fått nye oppgaver. Et hopp i grafen kan derfor være et brudd i serien og ikke ny politikk.</div></div></section></div><div class="view" id="v-brief" hidden><section class="band" id="briefark"><div class="in"><p class="noprint"><label class="f" for="briefSel">Område</label><select id="briefSel"></select></p><div id="brief"></div></div></section></div><div class="view" id="v-ordliste" hidden><section class="band" id="ordliste"><div class="in"><h1>Ordliste</h1><p class="lede">Ord som brukes på Bevilget, forklart kort. De samme forklaringene kommer opp når du trykker på et understreket ord.</p><p><label class="f" for="ordQ">Filtrer</label><input id="ordQ" type="search" autocomplete="off" placeholder="Skriv et ord"></p><div id="ordL" class="ordl"></div></div></section></div><div class="view" id="v-apnedata" hidden><section class="band" id="apnedata"><div class="in"><h1>Åpne data</h1><p class="lede">Tallene bak Bevilget kan lastes ned og brukes fritt, også kommersielt, så lenge du oppgir Bevilget.no som kilde (CC BY 4.0).</p><div class="scroll"><table class="dtab"><thead><tr><th>Fil</th><th>Innhold</th><th>Format</th></tr></thead><tbody><tr><td><a href="data/hovedtall.csv">hovedtall.csv</a></td><td>Statens utgifter og inntekter utenom olje, oljekorrigert og strukturelt underskudd, per år og fase (forslag og vedtatt), mrd. løpende kroner.</td><td>CSV</td></tr><tr><td><a href="data/omrader.csv">omrader.csv</a></td><td>24 faste utgiftsområder og 7 inntektsgrupper, vedtatt budsjett 2006–2026, i løpende kroner og 2026-kroner.</td><td>CSV</td></tr><tr><td><a href="data/omrader.json">omrader.json</a></td><td>De samme områdene med navn og merknader.</td><td>JSON</td></tr><tr><td><a href="data/kapitler.csv">kapitler.csv</a></td><td>Alle kapitler i vedtatt budsjett 2006–2026, poster under 90, mill. løpende kroner, med område.</td><td>CSV</td></tr><tr><td><a href="data/kapitler.json">kapitler.json</a></td><td>De samme kapitlene i kompakt form, brukt av søket.</td><td>JSON</td></tr><tr><td><a href="data/kpi.csv">kpi.csv</a></td><td>SSBs konsumprisindeks (2004 = 100), som brukes til 2026-kroner. 2027 er et anslag.</td><td>CSV</td></tr></tbody></table></div><div class="les"><b>Slik er filene laget</b>CSV-filene bruker semikolon som skilletegn, komma som desimaltegn og UTF-8. De åpnes direkte i vanlige regneark. Kildene er de samme som på resten av siden, se <a href="#kilder">kildelisten</a>. Grupperingen i områder er Bevilgets egen, se <a href="analysemetode.html">analysemetoden</a>.</div><p>Slik henviser du: Bevilget.no. (2026). <i>Bevilget: Statsbudsjettene 2006–2027</i> [Datasett]. Hentet fra https://bevilget.no/#apnedata</p></div></section></div><div class="view" id="v-om" hidden><section class="band f3" data-f3="v-om"><div class="in"><p class="f3k"><b>Kort fortalt:</b> Her står hvor tallene kommer fra, hva som er offisielle tall og hva som er egne beregninger.</p><details><summary>Mer forklaring</summary><p>Bevilget bruker offentlige kilder: Stortingets vedtak, regjeringens proposisjoner, Nasjonalbudsjettet og SSB. Der Bevilget regner om eller grupperer tallene, er det merket som egen beregning. Tekst som lages av et dataprogram, er merket som automatisk tekst.</p></details><details><summary>Slik er det regnet</summary><p>Fagord er forklart i <a href="#ordliste">ordlisten</a>. Alle kilder står i <a href="#kilder">kildelisten</a>, og dataene kan lastes ned under <a href="#apnedata">Åpne data</a>.</p></details></div></section>
 <section class="band" id="om"><div class="in">
 <h1>Om tallene</h1>
@@ -930,7 +923,7 @@ const lvl=l=>l==='full'?'Full detalj':l==='totals'?'Hovedtall':'Bare underskudd'
 function route(){lesLenke();const h=HP().id||'forside';const el=document.getElementById(h);const v=el?(el.classList.contains('view')?el:el.closest('.view')):null;const view=v||$('v-forside');
  document.querySelectorAll('.view').forEach(x=>x.hidden=x!==view);
  document.querySelectorAll('.tabs a').forEach(a=>a.setAttribute('aria-current',(a.dataset.vs||a.dataset.v||'').split(' ').includes(view.id)?'page':'false'));
- if(el&&!el.classList.contains('view')&&!['forside','budsjett','trykk','husholdning','om','analyser','prioritet','nedprioritert','finn','briefark','ordliste','apnedata'].includes(h))el.scrollIntoView();else window.scrollTo(0,0);
+ if(el&&!el.classList.contains('view')&&!['forside','budsjett','trykk','husholdning','om','analyser','prioritet','nedprioritert','finn','briefark','ordliste','apnedata','formeg'].includes(h))el.scrollIntoView();else window.scrollTo(0,0);
  if(typeof renderAll==='function'&&HP().q.toString())renderAll();requestAnimationFrame(drawAll);}
 addEventListener('hashchange',route);
 
@@ -1068,7 +1061,7 @@ function renderCompare(){
   const d=r.va!=null&&r.vb!=null?r.vb-r.va:null,p=d!=null&&r.va?d/r.va*100:null,w=d!=null?Math.abs(d)/mxd*50:0;
   return `<tr class="${r.cls||''}"><td>${esc(r.n)}</td><td>${f1(r.va)}</td><td>${f1(r.vb)}</td><td>${sgn(d)}</td><td>${p==null?'–':sgn(p)+' %'}</td><td class="dcol"><span class="dv"><i class="${d<0?'neg':'pos'}" style="width:${w}%;${d<0?`right:50%`:`left:50%`}"></i></span></td></tr>`;}).join('')+'</tbody>';
  $('cNote').textContent=`Tall i ${unit()}.`+(st.kv!=='nom'?` ${a} er regnet om til 2026-priser med KPI.`:'');
- $('cMerk').textContent=(A.status==='vedtatt'&&Bb.status==='vedtatt'?'Postene er Stortingets vedtatte budsjett fra blå bok, summert fra kapitler og poster.':(A.status==='vedtatt')!==(Bb.status==='vedtatt')?'Det ene året finnes bare som regjeringens forslag, så bare hovedtallene sammenlignes.':'Postene er regjeringens forslag fra oktober.')+' Vedtatt budsjett og regnskap for hovedtallene står under hvert år øverst på siden. Regelstyrte utgifter vokser av seg selv når flere blir pensjonister eller satsene reguleres, så økningen der er i liten grad nye satsinger. Reell vekst skyldes også at befolkningen har økt; velg «Per innbygger» for å ta hensyn til det. '+(a<2023&&b>=2023?'Fra 2023 er militær støtte til Ukraina skilt ut fra forsvar. Støtte som ble bevilget etter at budsjettet ble lagt fram, er ikke med. ':'')+(full?'Der et av årene slår sammen uføretrygd og arbeidsavklaringspenger i «øvrige sosiale formål», er de tre postene slått sammen i sammenligningen. '+(A.status==='vedtatt'?(a<2009&&b>=2009?' Fra 2009 fikk kommunene en mindre del av skatten og mer i rammetilskudd (nytt inntektssystem), så økningen i rammetilskudd er delvis en omlegging.':''):'Samferdsel er definert smalere i 2013.'):'Minst ett av årene mangler fordeling på poster, så bare hovedtallene sammenlignes.');
+ $('cMerk').textContent=(A.status==='vedtatt'&&Bb.status==='vedtatt'?'Postene er Stortingets vedtatte budsjett fra blå bok, summert fra kapitler og poster.':(A.status==='vedtatt')!==(Bb.status==='vedtatt')?'Det ene året finnes bare som regjeringens forslag, så bare hovedtallene sammenlignes.':'Postene er regjeringens forslag fra oktober.')+' Vedtatt budsjett og regnskap for hovedtallene står under hvert år øverst på siden. Regelstyrte utgifter vokser av seg selv når flere blir pensjonister eller satsene reguleres, så økningen der er i liten grad nye satsinger. Det samme gjelder inntektene: skatter og avgifter øker mest fordi grunnlaget øker (flere i jobb, høyere lønn og priser, større overskudd i bedriftene), ikke fordi satsene er endret. Det gjelder også i 2026-kroner, for KPI tar bort prisveksten, men ikke reallønnsvekst og høyere overskudd. Reell vekst skyldes også at befolkningen har økt; velg «Per innbygger» for å ta hensyn til det. '+(a<2023&&b>=2023?'Fra 2023 er militær støtte til Ukraina skilt ut fra forsvar. Støtte som ble bevilget etter at budsjettet ble lagt fram, er ikke med. ':'')+(full?'Der et av årene slår sammen uføretrygd og arbeidsavklaringspenger i «øvrige sosiale formål», er de tre postene slått sammen i sammenligningen. '+(A.status==='vedtatt'?(a<2009&&b>=2009?' Fra 2009 fikk kommunene en mindre del av skatten og mer i rammetilskudd (nytt inntektssystem), så økningen i rammetilskudd er delvis en omlegging.':''):'Samferdsel er definert smalere i 2013.'):'Minst ett av årene mangler fordeling på poster, så bare hovedtallene sammenlignes.');
 }
 const OM=ALL.omrader;
 function renderOmtab(){
@@ -2218,90 +2211,75 @@ setVis(fag);
 
 </script>
 <script>
-{ /* v11: «Budsjettet for meg» (Lommeboka) og områdekartet. Leser simulatoren, Budsjettvirkning og omr.json. Endrer ingenting og lagrer ingenting. */
+{ /* v11c: «Budsjettet for meg». Brukerens egne valg av retning per tema, målt mot vedtatte budsjetter. Ingen vekter, ingen profiler, ingenting lagres. */
 const $=id=>document.getElementById(id);
-const nf=new Intl.NumberFormat('nb-NO',{maximumFractionDigits:0}),kr=v=>nf.format(Math.round(v)),
- sg=v=>Math.round(v)===0?'0':(v>0?'+':'−')+nf.format(Math.abs(Math.round(v))),
- esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),
- pp=v=>(v>0?'+':v<0?'−':'')+Math.abs(v).toLocaleString('nb-NO',{maximumFractionDigits:1});
-const liste=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' og '+a[a.length-1];
-
-/* ---------- Lommeboka ---------- */
-if($('formeg')&&window.BevilgetVirkning&&window.BevilgetSim){
-const D=ALL.husholdning,A=D.aar,BASE=D.meta.grunnaar,VK=window.BevilgetVirkning,SIM=window.BevilgetSim;
-const YS=Object.keys(A).map(Number).sort((a,b)=>a-b).filter(y=>A[y-1]);
-const KOMP=[['skatt','Skatt på lønn',['skatt'],1,'skatt på lønn'],['formue','Formuesskatt og utbytteskatt',null,0,'formuesskatt'],['driv','Drivstoffavgifter',['driv'],0,'drivstoffavgifter'],['el','Elavgift',['el'],0,'elavgift'],
- ['barn','Barnetrygd og kontantstøtte',['bt','ks'],1,'barnetrygd'],['bhg','Barnehagepris og SFO',['bhg','sfo'],1,'barnehagepris'],['mva','Moms på annet forbruk',['mva'],0,'moms']];
-const valgt=new Set(KOMP.filter(k=>k[3]).map(k=>k[0]));
-const clone=o=>JSON.parse(JSON.stringify(o));
-function trinn(L,tr){let s=0;tr.forEach(([g,t],i)=>{const nx=i+1<tr.length?tr[i+1][0]:Infinity;if(L>g)s+=(Math.min(L,nx)-g)*t;});return s;}
-function husSim(){const S=SIM.state(),bud=SIM.budsjett(),a=A[BASE].avgift;
- const forbruk=bud.filter(r=>r.type!=='strom'&&r.type!=='diesel'&&r.type!=='bensin'&&r.mva!=='none').map(r=>{const s=r.mva==='mat'?a.mvaMat:r.mva==='transport'?a.mvaPersontransport:a.mvaGenerell;return {netto:r.kr*12/(1+s),mva:r.mva};});
- return {voksne:S.voksne,barn:S.barn,boliglan:S.boliglan,bil:S.bil,kmAar:S.bil==='ingen'?0:S.kmAar,stromKwh:S.stromKwh,rente:S.rente,renteAv:S.renteAv,forbruk,formue:S.formue||{}};}
-const harFormue=H=>H.formue&&Object.values(H.formue).some(v=>v>0);
-/* Formuesskatt og utbytteskatt, samme modell som simulatoren. ref=true: fjorårets regler med beløpsgrenser ført fram med anslått prisvekst. */
-function formue(H,y,ref){const F=H.formue||{};let fr=A[ref?y-1:y].formue;if(!fr)return 0;
- if(ref){const pf=VK.NB[y]?1+VK.NB[y][1]/100:A[y].kpi/A[y-1].kpi;fr=clone(fr);fr.kommune=fr.kommune.map(([g,t])=>[g*pf,t]);fr.stat=fr.stat.map(([g,t])=>[g*pf,t]);if(fr.primaerHoy)fr.primaerHoy=[fr.primaerHoy[0]*pf,fr.primaerHoy[1]];}
- const g=A[y].kpi/A[BASE].kpi,P=(F.primaer||0)*g,Sk=(F.sekundaer||0)*g,B=(F.bank||0)*g,Ak=(F.aksjer||0)*g,us=(F.utbytte||0)*g*fr.utbytteSats;
- if(!(P||Sk||B||Ak))return -us;
- let pv=P*fr.primaerbolig;if(fr.primaerHoy&&P>fr.primaerHoy[0])pv=fr.primaerHoy[0]*fr.primaerbolig+(P-fr.primaerHoy[0])*fr.primaerHoy[1];
- const brutto=pv+Sk*fr.sekundaerbolig+B+Ak,ligning=brutto-Ak*(1-fr.aksjer);
- const gjeld=(H.boliglan+H.voksne.reduce((s,v)=>s+(v.studielan||0),0))*g,red=brutto>0?gjeld*Ak*(1-fr.aksjer)/brutto:0;
- const n=Math.max(1,H.voksne.length),per=Math.max(0,ligning-(gjeld-red))/n;
- return -(n*(trinn(per,fr.kommune)+trinn(per,fr.stat))+us);}
-/* Tabell [år][komponent] = kroner. Endring: årets regler minus referansesystemet, 2026-kr (KPI). Nivå: årets regler, lønnsjustert til 2026. */
-function tall(H,maal){return YS.map(y=>{const R=VK.beregn(H,y,true),kk=maal==='E'?A[BASE].kpi/A[y].kpi:A[BASE].lonnsindeks/A[y].lonnsindeks,o={};
- KOMP.forEach(([id,,ps])=>{o[id]=ps?ps.reduce((s,p)=>s+(maal==='E'?R.g[p]-R.f[p]:R.g[p]),0)*kk:(harFormue(H)?(maal==='E'?formue(H,y,false)-formue(H,y,true):formue(H,y,false))*kk:0);});return o;});}
-const rang=(T,ks)=>YS.map((y,i)=>[y,ks.reduce((s,k)=>s+T[i][k],0)]).sort((a,b)=>b[1]-a[1]);
-const navn=id=>KOMP.find(k=>k[0]===id)[1],kort=id=>KOMP.find(k=>k[0]===id)[4];
-
-$('fmHH').innerHTML='<option value="sim">Husholdningen i simulatoren</option>'+D.husholdninger.map((p,i)=>`<option value="${i}">${esc(p.navn)}</option>`).join('');
-function komp(H){$('fmKomp').innerHTML=KOMP.map(([id,n])=>{const off=id==='formue'&&!harFormue(H);
- return `<label${off?' class="off" title="Legg inn formue i simulatoren for å bruke dette valget"':''}><input type="checkbox" value="${id}"${valgt.has(id)&&!off?' checked':''}${off?' disabled':''}> ${esc(n)}${off?' <small>(legg inn formue i simulatoren)</small>':''}</label>`;}).join('');}
-function render(){const hv=$('fmHH').value,H=hv==='sim'?husSim():Object.assign(VK.husFraPreset(D.husholdninger[+hv]),{formue:{}}),maal=$('fmMaal').value;
- komp(H);const ks=[...valgt].filter(k=>k!=='formue'||harFormue(H));
- const hhN=hv==='sim'?'husholdningen i simulatoren':D.husholdninger[+hv].navn.toLowerCase();
- if(!ks.length){$('fmRes').innerHTML='<p>Velg minst én regel.</p>';$('fmCols').innerHTML=$('fmYl').innerHTML=$('fmTab').innerHTML=$('fmNote').textContent='';return;}
- const T=tall(H,maal),ord=rang(T,ks),v=YS.map((y,i)=>ks.reduce((s,k)=>s+T[i][k],0)),best=ord[0],nr2=ord[1],nr3=ord[2];
- const ks2=ks.map(kort),E=maal==='E',enh=E?'kr i året (2026-kroner)':'kr i året (lønnsjustert til 2026)';
- if(Math.max(...v.map(Math.abs))<50){$('fmRes').innerHTML=`<p>Med ${esc(liste(ks2))} for ${esc(hhN)} endret reglene seg lite eller ingenting fra år til år. Prøv andre valg eller en annen husholdning.</p>`;}
- else{let fol='';if(ks.length>1){const alt=[];ks.forEach(k=>{const o=rang(T,ks.filter(x=>x!==k))[0][0];if(o!==best[0])alt.push(`Tar du bort ${kort(k)}, blir det ${o} i stedet.`);});fol=alt.slice(0,2).join(' ');}
-  const nær=best[1]-nr2[1]<1000?' Forskjellen til nummer to er under 1 000 kr, så årene er omtrent like.':'';
-  $('fmRes').innerHTML=`<p class="fm-l">Med ${esc(liste(ks2))} for ${esc(hhN)} ${E?`ga budsjettet for ${best[0]} mest i forhold til fjorårets regler`:`kom husholdningen best ut med reglene for ${best[0]} (lønnsjustert, minus betyr netto betalt)`}:</p>
-  <p class="fm-big">${best[0]}: ${sg(best[1])} kr</p>
-  <p>Deretter ${nr2[0]} (${sg(nr2[1])} kr) og ${nr3[0]} (${sg(nr3[1])} kr). Minst: ${ord[ord.length-1][0]} (${sg(ord[ord.length-1][1])} kr).${nær} ${esc(fol)}</p>
-  <p><button type="button" class="small" id="fmVis" data-y="${best[0]}">Vis utregningen for ${best[0]}</button> <a href="#budsjett?aar=${best[0]}">Se hele budsjettet for ${best[0]}</a></p>`;}
- const pos=Math.max(...v,0),neg=Math.min(...v,0),span=pos-neg||1,z=pos/span*100;
- $('fmCols').innerHTML=`<div class="fm-z" style="top:${z}%"></div>`+v.map((x,i)=>{const h=Math.abs(x)/span*100,y=YS[i];
-  return `<div class="fm-c${y===best[0]&&Math.abs(x)>=50?' top':''}${y>=2027?' fx':''}" title="${y}: ${sg(x)} kr"><i class="${x<0?'neg':''}" style="top:${x>=0?z-h:z}%;height:${h}%"></i></div>`;}).join('');
- $('fmYl').innerHTML=YS.map(y=>`<span>${String(y).slice(2)}</span>`).join('');
- $('fmNote').textContent=`Søylene viser ${E?'gevinst (petrol) eller tap (brun) mot fjorårets regler':'hva de valgte reglene ga (petrol) eller kostet (brun)'}, i ${enh}. Den mørkeste søylen er året som passet best med valgene dine. 2027 er forslag og budsjettforlik. Strømstøtten 2022–2023 og koronatiltakene er ikke med.`;
- $('fmTab').innerHTML=`<thead><tr><th>Plass</th><th>År</th><th class="num">Sum</th>${ks.map(k=>`<th class="num">${esc(navn(k))}</th>`).join('')}</tr></thead><tbody>`+
-  ord.map(([y,s],r)=>{const i=YS.indexOf(y);return `<tr><td>${r+1}</td><td>${y}</td><td class="num"><b>${sg(s)}</b></td>${ks.map(k=>`<td class="num">${sg(T[i][k])}</td>`).join('')}</tr>`;}).join('')+'</tbody>';}
-$('fmHH').onchange=render;$('fmMaal').onchange=render;
-$('fmKomp').addEventListener('change',e=>{const c=e.target;if(c.type!=='checkbox')return;c.checked?valgt.add(c.value):valgt.delete(c.value);render();});
-$('fmRes').addEventListener('click',e=>{const b=e.target.closest('#fmVis');if(!b||!$('vAar'))return;$('vAar').value=b.dataset.y;$('vAar').dispatchEvent(new Event('change'));$('virkning').scrollIntoView({behavior:'smooth'});});
-const gammel=window.BevilgetSimHook;window.BevilgetSimHook=()=>{if(gammel)gammel();if($('fmHH').value==='sim')render();};
-render();
-}
-
-/* ---------- Områdekartet ---------- */
-if($('omradekart')&&$('omrdata')){
-const O=JSON.parse($('omrdata').textContent),K=ALL.kpi,AR=Object.keys(O.aar).map(Number).sort((a,b)=>a-b).slice(1);
-const OMR=O.utg.filter(u=>u.id!=='ukraina');const valgt=new Set(['familie','barnehage','sykehus','forsvar','kommuner']);
-const KOMM=new Set(['barnehage','skole','omsorg']);
-const tot=y=>O.aar[y].totU-(O.aar[y].ukraina||0),av=(id,y)=>id==='forsvar'?O.aar[y].forsvar:O.aar[y][id];
-const vekst=(a,b,y)=>(a/b)/(K[y]/K[y-1])*100-100;
-$('okKomp').innerHTML=OMR.map(u=>`<label><input type="checkbox" value="${u.id}"${valgt.has(u.id)?' checked':''}> ${esc(u.navn)}</label>`).join('');
-function render(){const ids=OMR.filter(u=>valgt.has(u.id));
- const bv=AR.map(y=>vekst(tot(y),tot(y-1),y));
- $('okTab').innerHTML=`<thead><tr><th scope="col">Område</th>${AR.map(y=>`<th scope="col" class="num">${y}</th>`).join('')}</tr></thead><tbody>`+
-  `<tr class="ok-b"><th scope="row">Budsjettet, reell vekst %</th>${bv.map(x=>`<td class="num">${pp(x)}</td>`).join('')}</tr>`+
-  ids.map(u=>`<tr><th scope="row">${esc(u.navn)}${KOMM.has(u.id)?' *':''}</th>${AR.map((y,i)=>{const a=av(u.id,y),b=av(u.id,y-1);if(!(a>0&&b>0))return '<td class="ok-na">–</td>';
-   const g=vekst(a,b,y),d=g-bv[i],w=Math.round(Math.min(Math.abs(d)/10,1)*70+8),brudd=Math.abs(g)>30;
-   return `<td class="num${brudd?' ok-br':''}" style="background:color-mix(in srgb,var(${d>=0?'--em':'--neg'}) ${w}%,var(--bg));${w>45?'color:var(--bg)':''}" title="${esc(u.navn)} ${y}: vokste ${pp(g)} % mot budsjettets ${pp(bv[i])} % i faste kroner.${brudd?' Over 30 % endring, mulig brudd i serien.':''}">${pp(d)}</td>`;}).join('')}</tr>`).join('')+'</tbody>';
- $('okNote').textContent='Tallene i feltene er prosentpoeng over (+) eller under (−) budsjettets vekst. Vedtatte budsjetter fra blå bok 2006–2026, regnet om med KPI.'+(ids.some(u=>KOMM.has(u.id))?' * Barnehage, skole og eldreomsorg betales mest av kommunene gjennom rammetilskuddet (området Kommuner). Statens egne poster for disse er små og endrer seg mye når ordninger flyttes.':'');}
-$('okKomp').addEventListener('change',e=>{const c=e.target;if(c.type!=='checkbox')return;c.checked?valgt.add(c.value):valgt.delete(c.value);render();});
+if($('formeg')&&$('omrdata')&&window.BevilgetVirkning){
+const D=ALL.husholdning,A=D.aar,BASE=D.meta.grunnaar,VK=window.BevilgetVirkning,NB=VK.NB,K=ALL.kpi,O=JSON.parse($('omrdata').textContent);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=v=>(v>0?'+':v<0?'−':'')+Math.abs(v).toLocaleString('nb-NO',{maximumFractionDigits:1});
+const SISTE=2026; /* bare vedtatte budsjetter */
+const pf=y=>NB[y]?1+NB[y][1]/100:A[y].kpi/A[y-1].kpi,k26=y=>A[BASE].kpi/A[y].kpi;
+const ONAVN={};O.utg.forEach(u=>ONAVN[u.id]=u.navn);
+const UTG=['klima','innvandring','forsvar','bistand','sykehus','justis','kollektiv','vei','hoyere','kultur','landbruk','familie','kommuner'].filter(id=>ONAVN[id]);
+/* [id, navn, forklaring, terskel, enhet, +betyr lavere] */
+const REG=[['formue','Formuesskatt','Skatt på 20 mill. kr i nettoformue (2026-kr) mot fjorårets regler, bunnfradraget ført fram med prisveksten',500,' kr',0],
+ ['utbytte','Skatt på utbytte','Endring i effektiv skattesats på utbytte',0.2,' pp',0],
+ ['lonn','Skatt på lønn','Skatt for «Enslig» mot fjorårets regler ført fram med anslått lønnsvekst',200,' kr',1],
+ ['diesel','Drivstoffavgifter','Veibruks- og CO₂-avgift på diesel per liter, reell endring',1,' %',0],
+ ['el','Elavgift','Elavgift per kWh, reell endring',1,' %',0],
+ ['mat','Moms på mat','Momssats på mat',0.1,' pp',0],
+ ['barnetrygd','Barnetrygd og kontantstøtte','For «Par med små barn» mot fjorårets satser ført fram med prisveksten',200,' kr',0],
+ ['bhg','Barnehagepris','Foreldrebetaling for «Par med små barn» mot fjorårets pris ført fram med prisveksten',200,' kr',1]];
+const RYS=Object.keys(A).map(Number).filter(y=>A[y-1]&&y<=SISTE).sort((a,b)=>a-b);
+const OYS=Object.keys(O.aar).map(Number).sort((a,b)=>a-b).slice(1).filter(y=>y<=SISTE);
+const YRS=[...new Set([...OYS,...RYS])].sort((a,b)=>a-b);
+/* Utgiftsområder: reell vekst minus reell vekst i totalen (uten Ukraina). */
+const tot=y=>O.aar[y].totU-(O.aar[y].ukraina||0),vk=(a,b,y)=>(a/b)/(K[y]/K[y-1])*100-100,TOT={};OYS.forEach(y=>TOT[y]=vk(tot(y),tot(y-1),y));
+const OM={};UTG.forEach(id=>{OM[id]={};OYS.forEach(y=>{const a=O.aar[y][id],b=O.aar[y-1][id];OM[id][y]=a>0&&b>0?{g:vk(a,b,y),d:vk(a,b,y)-TOT[y]}:null;});});
+/* Regler */
+const pres=n=>D.husholdninger.find(h=>h.navn===n),RG={};
+const trinn=(L,tr)=>{let s=0;tr.forEach(([g,r],i)=>{const nx=i+1<tr.length?tr[i+1][0]:Infinity;if(L>g)s+=(Math.min(L,nx)-g)*r;});return s;};
+const fskatt=(fr,W)=>trinn(W,fr.kommune)+trinn(W,fr.stat);
+const hE=pres('Enslig'),hB=pres('Par med små barn');
+RYS.forEach(y=>{const a=A[y].avgift,c=A[y-1].avgift,o={};
+ if(hE){const x=VK.beregn(VK.husFraPreset(hE),y,false);o.lonn=(x.g.skatt-x.f.skatt)*k26(y);}
+ if(hB){const x=VK.beregn(VK.husFraPreset(hB),y,false);o.barnetrygd=(x.g.bt+x.g.ks-x.f.bt-x.f.ks)*k26(y);o.bhg=(x.g.bhg+x.g.sfo-x.f.bhg-x.f.sfo)*k26(y);}
+ o.diesel=((a.veibrukDiesel+a.co2Diesel)/((c.veibrukDiesel+c.co2Diesel)*pf(y))-1)*100;
+ o.el=(a.elavgiftOre/(c.elavgiftOre*pf(y))-1)*100;
+ o.mat=(a.mvaMat-c.mvaMat)*100;
+ const fr=A[y].formue,fo=A[y-1].formue;
+ if(fr&&fo){const g=1/k26(y),W=20e6*g,q=pf(y),r=JSON.parse(JSON.stringify(fo));r.kommune=r.kommune.map(([t,s])=>[t*q,s]);r.stat=r.stat.map(([t,s])=>[t*q,s]);
+  o.formue=(fskatt(fr,W)-fskatt(r,W))*k26(y);o.utbytte=(fr.utbytteSats-fo.utbytteSats)*100;}
+ RG[y]=o;});
+const VAL={};
+const navn=id=>ONAVN[id]||REG.find(r=>r[0]===id)[1];
+function seg(id,a,b){return `<span class="fm-seg" role="group" aria-label="${esc(navn(id))}">${[[a,a],[b,b],['','Ikke valgt']].map(([k,l])=>`<button type="button" data-fm="${id}" data-v="${k}" class="${k?'':'u'}" aria-pressed="false">${l[0].toUpperCase()+l.slice(1)}</button>`).join('')}</span>`;}
+$('fmU').innerHTML=UTG.map(id=>`<div class="fm-r"><span class="n">${esc(ONAVN[id])}</span>${seg(id,'mer','mindre')}</div>`).join('');
+$('fmR').innerHTML=REG.map(([id,n,f])=>`<div class="fm-r"><span class="n">${esc(n)}<small>${esc(f)}</small></span>${seg(id,'høyere','lavere')}</div>`).join('');
+/* s: +1 din retning, −1 mot, 0 innenfor terskelen */
+function sig(id,y){const v=VAL[id];if(!v)return undefined;
+ if(OM[id]){const o=OM[id][y];if(!o)return null;const s=Math.abs(o.d)<1?0:Math.sign(o.d);return {s:v==='mer'?s:-s,t:`vokste ${fmt(o.g)} % mot statens utgifter ${fmt(TOT[y])} %, i faste kroner (${fmt(o.d)} prosentpoeng)`,b:Math.abs(o.g)>30};}
+ const r=REG.find(x=>x[0]===id),x=RG[y]&&RG[y][id];if(x==null)return null;const opp=r[5]?-x:x,s=Math.abs(x)<r[3]?0:Math.sign(opp);
+ return {s:v==='høyere'?s:-s,t:(r[5]?(x>=0?'lavere med ':'høyere med ')+Math.abs(x).toLocaleString('nb-NO',{maximumFractionDigits:0}):fmt(x))+r[4],b:false};}
+const tell=ids=>YRS.map(y=>{let j=0,m=0,z=0,k=0;ids.forEach(id=>{const g=sig(id,y);if(!g)return;k++;g.s>0?j++:g.s<0?m++:z++;});return {y,j,m,z,k};}).filter(r=>r.k>0);
+const ord=T=>[...T].sort((a,b)=>(b.j-b.m)-(a.j-a.m)||b.j-a.j||b.y-a.y);
+function render(){const ids=Object.keys(VAL).filter(k=>VAL[k]);
+ document.querySelectorAll('#formeg [data-fm]').forEach(b=>b.setAttribute('aria-pressed',String((VAL[b.dataset.fm]||'')===b.dataset.v)));
+ if(!ids.length){$('fmRes').innerHTML='<p>Velg minst ett tema og en retning. Da ser du hvilke vedtatte budsjetter som gikk i din retning.</p>';$('fmMx').innerHTML='';return;}
+ const T=tell(ids),O2=ord(T),b=O2[0],sc=r=>r.j-r.m,lik=O2.filter(r=>sc(r)===sc(b)&&r.j===b.j).map(r=>r.y).sort((a,c)=>a-c),v=[...T].sort((a,c)=>(c.m-c.j)-(a.m-a.j)||c.m-a.m)[0];
+ const neste=O2.filter(r=>!lik.includes(r.y)).slice(0,2);
+ const alt=[];if(ids.length>1)ids.forEach(id=>{const o=ord(tell(ids.filter(x=>x!==id)))[0];if(!lik.includes(o.y))alt.push(`Tar du bort ${navn(id).toLowerCase()}, blir det ${o.y}.`);});
+ $('fmRes').innerHTML=`<p>Med dine ${ids.length} valg gikk ${lik.length>1?'disse vedtatte budsjettene':'dette vedtatte budsjettet'} oftest i din retning:</p><p class="fm-big">${lik.join(', ')}</p>
+ <p>${lik.length>1?'De står likt':b.y}: ${b.j} av ${b.k} tema i din retning, ${b.m} mot og ${b.z} omtrent uendret.${neste.length?' Deretter '+neste.map(r=>`${r.y} (${r.j} i din retning, ${r.m} mot)`).join(' og ')+'.':''} Flest mot: ${v.y} (${v.m} av ${v.k} målte tema mot, ${v.j} i din retning). Alle temaene teller likt. ${esc(alt.slice(0,2).join(' '))}</p>
+ <p><a href="#budsjett?aar=${lik[lik.length-1]}">Se hele budsjettet for ${lik[lik.length-1]}</a></p>`;
+ $('fmMx').innerHTML=`<thead><tr><th scope="col">Tema (din retning)</th>${T.map(r=>`<th scope="col" class="${lik.includes(r.y)?'top':''}">${r.y}</th>`).join('')}</tr></thead><tbody>`+
+  ids.map(id=>`<tr><th scope="row">${esc(navn(id))} <span class="note">(${VAL[id]})</span></th>${T.map(r=>{const g=sig(id,r.y);if(!g)return '<td></td>';const k=g.s>0?'j':g.s<0?'m':'z';
+   return `<td class="${k}${g.b?' b':''}" title="${esc(navn(id))} ${r.y}: ${esc(g.t)}${g.b?'. Over 30 % endring, mulig brudd i serien.':''}"><span aria-hidden="true">${g.s>0?'✓':g.s<0?'✗':'·'}</span><span class="sr">${g.s>0?'i din retning':g.s<0?'mot':'uendret'}</span></td>`;}).join('')}</tr>`).join('')+
+  `<tr class="sum"><th scope="row">I din retning / mot</th>${T.map(r=>`<td>${r.j}/${r.m}</td>`).join('')}</tr></tbody>`;}
+$('formeg').addEventListener('click',e=>{const b=e.target.closest('[data-fm]');if(b){VAL[b.dataset.fm]=b.dataset.v;render();}if(e.target.id==='fmNull'){for(const k in VAL)delete VAL[k];render();}});
+$('fmMaal').innerHTML='<thead><tr><th>Tema</th><th>Hva som måles</th><th>Omtrent uendret når</th><th>År</th><th>Kilde</th></tr></thead><tbody>'+
+ UTG.map(id=>`<tr><td>${esc(ONAVN[id])}</td><td>Reell vekst i området minus reell vekst i statens utgifter (uten Ukraina-støtten)</td><td>under 1 prosentpoeng</td><td>${OYS[0]}–${OYS[OYS.length-1]}</td><td>Blå bok (vedtatt budsjett), KPI fra SSB</td></tr>`).join('')+
+ REG.map(r=>`<tr><td>${esc(r[1])}</td><td>${esc(r[2])}</td><td>under ${r[3].toLocaleString('nb-NO')}${r[4]}</td><td>${RYS[0]}–${RYS[RYS.length-1]}</td><td>Vedtatte satser (Prop. 1 LS og Stortingets vedtak), anslag fra Nasjonalbudsjettet</td></tr>`).join('')+'</tbody>';
 render();
 }
 }
