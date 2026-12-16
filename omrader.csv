@@ -1,0 +1,652 @@
+﻿aar;type;id;navn;mrd_kr_lopende;mrd_2026_kr
+2006;utgift;forsvar;Forsvar;30,61;51,67
+2006;utgift;ukraina;Militær støtte til Ukraina;0,00;0,00
+2006;utgift;sykehus;Helse: sykehusene;69,95;118,09
+2006;utgift;helseAnnet;Helse: legemidler, fastlege og annen helse;26,88;45,38
+2006;utgift;omsorg;Eldreomsorg og kommunale helse- og omsorgstjenester (statlige tilskudd);3,04;5,13
+2006;utgift;skole;Skole (statlige tilskudd);5,77;9,74
+2006;utgift;barnehage;Barnehage (statlige tilskudd);14,78;24,95
+2006;utgift;hoyere;Høyere utdanning, fagskoler og forskning;34,17;57,68
+2006;utgift;familie;Familie og barnevern;32,01;54,04
+2006;utgift;pensjon;Alderspensjon;95,03;160,43
+2006;utgift;trygd;Sykepenger, uføretrygd, arbeid og NAV;127,45;215,16
+2006;utgift;kommuner;Kommuner og fylker (rammetilskudd mv.);53,87;90,94
+2006;utgift;vei;Samferdsel: vei;13,66;23,06
+2006;utgift;kollektiv;Samferdsel: jernbane og kollektiv;6,61;11,16
+2006;utgift;samfAnnet;Samferdsel: fly, kyst og post;1,25;2,11
+2006;utgift;justis;Politi og justis;16,20;27,35
+2006;utgift;innvandring;Innvandring og integrering;6,00;10,13
+2006;utgift;bistand;Bistand;17,70;29,88
+2006;utgift;klima;Klima og miljø;3,03;5,12
+2006;utgift;landbruk;Landbruk og mat;13,80;23,30
+2006;utgift;naering;Næring og fiskeri;3,95;6,67
+2006;utgift;kultur;Kultur;6,61;11,16
+2006;utgift;renter;Renter på statsgjelden;18,12;30,59
+2006;utgift;annet;Alt annet;55,90;94,37
+2006;inntekt;skatt;Skatt på inntekt og formue;135,40;228,58
+2006;inntekt;agatr;Arbeidsgiveravgift og trygdeavgift;167,50;282,77
+2006;inntekt;mva;Merverdiavgift;157,50;265,89
+2006;inntekt;bil;Avgifter på bil og drivstoff;41,80;70,57
+2006;inntekt;el;Elavgift;6,30;10,64
+2006;inntekt;tobalk;Avgifter på tobakk og alkohol;16,80;28,36
+2006;inntekt;annetInn;Andre avgifter og inntekter;60,30;101,80
+2007;utgift;forsvar;Forsvar;30,99;51,87
+2007;utgift;ukraina;Militær støtte til Ukraina;0,00;0,00
+2007;utgift;sykehus;Helse: sykehusene;74,98;125,49
+2007;utgift;helseAnnet;Helse: legemidler, fastlege og annen helse;28,69;48,02
+2007;utgift;omsorg;Eldreomsorg og kommunale helse- og omsorgstjenester (statlige tilskudd);3,08;5,15
+2007;utgift;skole;Skole (statlige tilskudd);5,18;8,67
+2007;utgift;barnehage;Barnehage (statlige tilskudd);18,02;30,16
+2007;utgift;hoyere;Høyere utdanning, fagskoler og forskning;35,67;59,70
+2007;utgift;familie;Familie og barnevern;32,58;54,53
+2007;utgift;pensjon;Alderspensjon;96,18;160,97
+2007;utgift;trygd;Sykepenger, uføretrygd, arbeid og NAV;138,94;232,54
+2007;utgift;kommuner;Kommuner og fylker (rammetilskudd mv.);57,72;96,60
+2007;utgift;vei;Samferdsel: vei;14,85;24,85
+2007;utgift;kollektiv;Samferdsel: jernbane og kollektiv;7,52;12,59
+2007;utgift;samfAnnet;Samferdsel: fly, kyst og post;1,23;2,06
+2007;utgift;justis;Politi og justis;16,56;27,72
+2007;utgift;innvandring;Innvandring og integrering;6,25;10,46
+2007;utgift;bistand;Bistand;19,98;33,44
+2007;utgift;klima;Klima og miljø;3,01;5,04
+2007;utgift;landbruk;Landbruk og mat;14,05;23,51
+2007;utgift;naering;Næring og fiskeri;4,28;7,16
+2007;utgift;kultur;Kultur;7,14;11,95
+2007;utgift;renter;Renter på statsgjelden;16,09;26,93
+2007;utgift;annet;Alt annet;62,80;105,11
+2007;inntekt;skatt;Skatt på inntekt og formue;155,50;260,25
+2007;inntekt;agatr;Arbeidsgiveravgift og trygdeavgift;175,80;294,23
+2007;inntekt;mva;Merverdiavgift;171,20;286,53
+2007;inntekt;bil;Avgifter på bil og drivstoff;44,60;74,65
+2007;inntekt;el;Elavgift;6,50;10,88
+2007;inntekt;tobalk;Avgifter på tobakk og alkohol;17,00;28,45
+2007;inntekt;annetInn;Andre avgifter og inntekter;71,10;119,00
+2008;utgift;forsvar;Forsvar;31,54;50,89
+2008;utgift;ukraina;Militær støtte til Ukraina;0,00;0,00
+2008;utgift;sykehus;Helse: sykehusene;83,97;135,50
+2008;utgift;helseAnnet;Helse: legemidler, fastlege og annen helse;29,96;48,34
+2008;utgift;omsorg;Eldreomsorg og kommunale helse- og omsorgstjenester (statlige tilskudd);1,33;2,15
+2008;utgift;skole;Skole (statlige tilskudd);5,62;9,07
+2008;utgift;barnehage;Barnehage (statlige tilskudd);21,58;34,82
+2008;utgift;hoyere;Høyere utdanning, fagskoler og forskning;37,58;60,64
+2008;utgift;familie;Familie og barnevern;33,77;54,49
+2008;utgift;pensjon;Alderspensjon;103,94;167,72
+2008;utgift;trygd;Sykepenger, uføretrygd, arbeid og NAV;142,80;230,42
+2008;utgift;kommuner;Kommuner og fylker (rammetilskudd mv.);64,85;104,64
+2008;utgift;vei;Samferdsel: vei;15,43;24,90
+2008;utgift;kollektiv;Samferdsel: jernbane og kollektiv;8,05;12,99
+2008;utgift;samfAnnet;Samferdsel: fly, kyst og post;1,24;2,00
+2008;utgift;justis;Politi og justis;18,09;29,19
+2008;utgift;innvandring;Innvandring og integrering;6,32;10,20
+2008;utgift;bistand;Bistand;21,54;34,76
+2008;utgift;klima;Klima og miljø;3,26;5,26
+2008;utgift;landbruk;Landbruk og mat;14,49;23,38
+2008;utgift;naering;Næring og fiskeri;4,91;7,92
+2008;utgift;kultur;Kultur;7,69;12,41
+2008;utgift;renter;Renter på statsgjelden;17,36;28,01
+2008;utgift;annet;Alt annet;69,79;112,61
+2008;inntekt;skatt;Skatt på inntekt og formue;173,20;279,48
+2008;inntekt;agatr;Arbeidsgiveravgift og trygdeavgift;194,30;313,53
+2008;inntekt;mva;Merverdiavgift;190,70;307,72
+2008;inntekt;bil;Avgifter på bil og drivstoff;46,10;74,39
+2008;inntekt;el;Elavgift;6,20;10,00
+2008;inntekt;tobalk;Avgifter på tobakk og alkohol;18,40;29,69
+2008;inntekt;annetInn;Andre avgifter og inntekter;79,80;128,77
+2009;utgift;forsvar;Forsvar;33,46;52,87
+2009;utgift;ukraina;Militær støtte til Ukraina;0,00;0,00
+2009;utgift;sykehus;Helse: sykehusene;102,65;162,21
+2009;utgift;helseAnnet;Helse: legemidler, fastlege og annen helse;26,67;42,14
+2009;utgift;omsorg;Eldreomsorg og kommunale helse- og omsorgstjenester (statlige tilskudd);1,99;3,14
+2009;utgift;skole;Skole (statlige tilskudd);5,92;9,35
+2009;utgift;barnehage;Barnehage (statlige tilskudd);24,31;38,41
+2009;utgift;hoyere;Høyere utdanning, fagskoler og forskning;39,58;62,54
+2009;utgift;familie;Familie og barnevern;35,97;56,84
+2009;utgift;pensjon;Alderspensjon;112,61;177,94
+2009;utgift;trygd;Sykepenger, uføretrygd, arbeid og NAV;151,75;239,79
+2009;utgift;kommuner;Kommuner og fylker (rammetilskudd mv.);72,50;114,56
+2009;utgift;vei;Samferdsel: vei;17,04;26,93
+2009;utgift;kollektiv;Samferdsel: jernbane og kollektiv;9,56;15,11
+2009;utgift;samfAnnet;Samferdsel: fly, kyst og post;1,35;2,13
+2009;utgift;justis;Politi og justis;19,81;31,30
+2009;utgift;innvandring;Innvandring og integrering;10,62;16,78
+2009;utgift;bistand;Bistand;23,75;37,53
+2009;utgift;klima;Klima og miljø;3,90;6,16
+2009;utgift;landbruk;Landbruk og mat;15,11;23,88
+2009;utgift;naering;Næring og fiskeri;5,44;8,60
+2009;utgift;kultur;Kultur;8,48;13,40
+2009;utgift;renter;Renter på statsgjelden;20,50;32,39
+2009;utgift;annet;Alt annet;78,82;124,55
+2009;inntekt;skatt;Skatt på inntekt og formue;189,30;299,13
+2009;inntekt;agatr;Arbeidsgiveravgift og trygdeavgift;214,90;339,58
+2009;inntekt;mva;Merverdiavgift;205,00;323,94
+2009;inntekt;bil;Avgifter på bil og drivstoff;45,90;72,53
+2009;inntekt;el;Elavgift;6,60;10,43
+2009;inntekt;tobalk;Avgifter på tobakk og alkohol;19,10;30,18
+2009;inntekt;annetInn;Andre avgifter og inntekter;92,30;145,85
+2010;utgift;forsvar;Forsvar;34,93;53,84
+2010;utgift;ukraina;Militær støtte til Ukraina;0,00;0,00
+2010;utgift;sykehus;Helse: sykehusene;98,83;152,33
+2010;utgift;helseAnnet;Helse: legemidler, fastlege og annen helse;26,00;40,07
+2010;utgift;omsorg;Eldreomsorg og kommunale helse- og omsorgstjenester (statlige tilskudd);3,85;5,93
+2010;utgift;skole;Skole (statlige tilskudd);6,34;9,77
+2010;utgift;barnehage;Barnehage (statlige tilskudd);26,83;41,35
+2010;utgift;hoyere;Høyere utdanning, fagskoler og forskning;40,18;61,93
+2010;utgift;familie;Familie og barnevern;38,25;58,95
+2010;utgift;pensjon;Alderspensjon;120,24;185,33
+2010;utgift;trygd;Sykepenger, uføretrygd, arbeid og NAV;184,19;283,89
+2010;utgift;kommuner;Kommuner og fylker (rammetilskudd mv.);86,03;132,60
+2010;utgift;vei;Samferdsel: vei;14,06;21,67
+2010;utgift;kollektiv;Samferdsel: jernbane og kollektiv;10,92;16,83
+2010;utgift;samfAnnet;Samferdsel: fly, kyst og post;2,10;3,24
+2010;utgift;justis;Politi og justis;21,46;33,08
+2010;utgift;innvandring;Innvandring og integrering;13,99;21,56
+2010;utgift;bistand;Bistand;24,09;37,13
+2010;utgift;klima;Klima og miljø;4,27;6,58
+2010;utgift;landbruk;Landbruk og mat;15,69;24,18
+2010;utgift;naering;Næring og fiskeri;5,99;9,23
+2010;utgift;kultur;Kultur;7,81;12,04
+2010;utgift;renter;Renter på statsgjelden;20,45;31,52
+2010;utgift;annet;Alt annet;76,60;118,06
+2010;inntekt;skatt;Skatt på inntekt og formue;174,80;269,42
+2010;inntekt;agatr;Arbeidsgiveravgift og trygdeavgift;221,30;341,09
+2010;inntekt;mva;Merverdiavgift;189,60;292,23
+2010;inntekt;bil;Avgifter på bil og drivstoff;43,20;66,58
+2010;inntekt;el;Elavgift;7,40;11,41
+2010;inntekt;tobalk;Avgifter på tobakk og alkohol;20,10;30,98
+2010;inntekt;annetInn;Andre avgifter og inntekter;72,90;112,36
+2011;utgift;forsvar;Forsvar;39,25;59,76
+2011;utgift;ukraina;Militær støtte til Ukraina;0,00;0,00
+2011;utgift;sykehus;Helse: sykehusene;102,52;156,09
+2011;utgift;helseAnnet;Helse: legemidler, fastlege og annen helse;26,91;40,97
+2011;utgift;omsorg;Eldreomsorg og kommunale helse- og omsorgstjenester (statlige tilskudd);4,21;6,41
+2011;utgift;skole;Skole (statlige tilskudd);6,69;10,19
+2011;utgift;barnehage;Barnehage (statlige tilskudd);0,54;0,82
+2011;utgift;hoyere;Høyere utdanning, fagskoler og forskning;42,59;64,85
+2011;utgift;familie;Familie og barnevern;39,24;59,75
+2011;utgift;pensjon;Alderspensjon;131,12;199,64
+2011;utgift;trygd;Sykepenger, uføretrygd, arbeid og NAV;189,46;288,47
+2011;utgift;kommuner;Kommuner og fylker (rammetilskudd mv.);131,34;199,97
+2011;utgift;vei;Samferdsel: vei;15,08;22,96
+2011;utgift;kollektiv;Samferdsel: jernbane og kollektiv;12,36;18,82
+2011;utgift;samfAnnet;Samferdsel: fly, kyst og post;1,94;2,95
+2011;utgift;justis;Politi og justis;22,40;34,11
+2011;utgift;innvandring;Innvandring og integrering;12,45;18,96
+2011;utgift;bistand;Bistand;24,49;37,29
+2011;utgift;klima;Klima og miljø;4,58;6,97
+2011;utgift;landbruk;Landbruk og mat;16,11;24,53
+2011;utgift;naering;Næring og fiskeri;5,95;9,06
+2011;utgift;kultur;Kultur;8,47;12,90
+2011;utgift;renter;Renter på statsgjelden;22,59;34,39
+2011;utgift;annet;Alt annet;74,82;113,92
+2011;inntekt;skatt;Skatt på inntekt og formue;202,40;308,17
+2011;inntekt;agatr;Arbeidsgiveravgift og trygdeavgift;229,80;349,89
+2011;inntekt;mva;Merverdiavgift;206,70;314,72
+2011;inntekt;bil;Avgifter på bil og drivstoff;47,90;72,93
+2011;inntekt;el;Elavgift;7,70;11,72
+2011;inntekt;tobalk;Avgifter på tobakk og alkohol;20,30;30,91
+2011;inntekt;annetInn;Andre avgifter og inntekter;85,40;130,03
+2012;utgift;forsvar;Forsvar;40,53;61,23
+2012;utgift;ukraina;Militær støtte til Ukraina;0,00;0,00
+2012;utgift;sykehus;Helse: sykehusene;106,20;160,44
+2012;utgift;helseAnnet;Helse: legemidler, fastlege og annen helse;28,35;42,83
+2012;utgift;omsorg;Eldreomsorg og kommunale helse- og omsorgstjenester (statlige tilskudd);4,63;6,99
+2012;utgift;skole;Skole (statlige tilskudd);6,80;10,27
+2012;utgift;barnehage;Barnehage (statlige tilskudd);0,34;0,51
+2012;utgift;hoyere;Høyere utdanning, fagskoler og forskning;44,85;67,76
+2012;utgift;familie;Familie og barnevern;40,77;61,59
+2012;utgift;pensjon;Alderspensjon;149,11;225,27
+2012;utgift;trygd;Sykepenger, uføretrygd, arbeid og NAV;193,63;292,53
+2012;utgift;kommuner;Kommuner og fylker (rammetilskudd mv.);143,53;216,84
+2012;utgift;vei;Samferdsel: vei;16,26;24,57
+2012;utgift;kollektiv;Samferdsel: jernbane og kollektiv;13,77;20,80
+2012;utgift;samfAnnet;Samferdsel: fly, kyst og post;1,72;2,60
+2012;utgift;justis;Politi og justis;25,31;38,24
+2012;utgift;innvandring;Innvandring og integrering;12,42;18,76
+2012;utgift;bistand;Bistand;25,52;38,55
+2012;utgift;klima;Klima og miljø;4,88;7,37
+2012;utgift;landbruk;Landbruk og mat;16,61;25,09
+2012;utgift;naering;Næring og fiskeri;6,02;9,09
+2012;utgift;kultur;Kultur;8,87;13,40
+2012;utgift;renter;Renter på statsgjelden;14,92;22,54
+2012;utgift;annet;Alt annet;76,07;114,92
+2012;inntekt;skatt;Skatt på inntekt og formue;228,80;345,66
+2012;inntekt;agatr;Arbeidsgiveravgift og trygdeavgift;246,70;372,71
+2012;inntekt;mva;Merverdiavgift;222,30;335,84
+2012;inntekt;bil;Avgifter på bil og drivstoff;50,80;76,75
+2012;inntekt;el;Elavgift;7,80;11,78
+2012;inntekt;tobalk;Avgifter på tobakk og alkohol;20,70;31,27
+2012;inntekt;annetInn;Andre avgifter og inntekter;83,70;126,45
+2013;utgift;forsvar;Forsvar;42,22;62,49
+2013;utgift;ukraina;Militær støtte til Ukraina;0,00;0,00
+2013;utgift;sykehus;Helse: sykehusene;111,96;165,72
+2013;utgift;helseAnnet;Helse: legemidler, fastlege og annen helse;30,00;44,41
+2013;utgift;omsorg;Eldreomsorg og kommunale helse- og omsorgstjenester (statlige tilskudd);4,75;7,03
+2013;utgift;skole;Skole (statlige tilskudd);7,27;10,76
+2013;utgift;barnehage;Barnehage (statlige tilskudd);0,33;0,49
+2013;utgift;hoyere;Høyere utdanning, fagskoler og forskning;46,89;69,41
+2013;utgift;familie;Familie og barnevern;43,03;63,69
+2013;utgift;pensjon;Alderspensjon;165,15;244,45
+2013;utgift;trygd;Sykepenger, uføretrygd, arbeid og NAV;194,71;288,20
+2013;utgift;kommuner;Kommuner og fylker (rammetilskudd mv.);149,34;221,05
+2013;utgift;vei;Samferdsel: vei;21,04;31,14
+2013;utgift;kollektiv;Samferdsel: jernbane og kollektiv;15,90;23,53
+2013;utgift;samfAnnet;Samferdsel: fly, kyst og post;1,96;2,90
+2013;utgift;justis;Politi og justis;26,27;38,88
+2013;utgift;innvandring;Innvandring og integrering;12,40;18,35
+2013;utgift;bistand;Bistand;28,04;41,50
+2013;utgift;klima;Klima og miljø;5,44;8,05
+2013;utgift;landbruk;Landbruk og mat;17,10;25,31
+2013;utgift;naering;Næring og fiskeri;6,28;9,30
+2013;utgift;kultur;Kultur;9,71;14,37
+2013;utgift;renter;Renter på statsgjelden;12,84;19,01
+2013;utgift;annet;Alt annet;84,67;125,33
+2013;inntekt;skatt;Skatt på inntekt og formue;252,50;373,74
+2013;inntekt;agatr;Arbeidsgiveravgift og trygdeavgift;265,20;392,54
+2013;inntekt;mva;Merverdiavgift;236,00;349,32
+2013;inntekt;bil;Avgifter på bil og drivstoff;50,80;75,19
+2013;inntekt;el;Elavgift;7,00;10,36
+2013;inntekt;tobalk;Avgifter på tobakk og alkohol;20,10;29,75
+2013;inntekt;annetInn;Andre avgifter og inntekter;82,10;121,52
+2014;utgift;forsvar;Forsvar;43,03;62,43
+2014;utgift;ukraina;Militær støtte til Ukraina;0,00;0,00
+2014;utgift;sykehus;Helse: sykehusene;118,59;172,05
+2014;utgift;helseAnnet;Helse: legemidler, fastlege og annen helse;31,53;45,74
+2014;utgift;omsorg;Eldreomsorg og kommunale helse- og omsorgstjenester (statlige tilskudd);7,41;10,75
+2014;utgift;skole;Skole (statlige tilskudd);8,84;12,82
+2014;utgift;barnehage;Barnehage (statlige tilskudd);0,37;0,54
+2014;utgift;hoyere;Høyere utdanning, fagskoler og forskning;49,31;71,54
+2014;utgift;familie;Familie og barnevern;44,75;64,92
+2014;utgift;pensjon;Alderspensjon;178,43;258,86
+2014;utgift;trygd;Sykepenger, uføretrygd, arbeid og NAV;194,82;282,64
+2014;utgift;kommuner;Kommuner og fylker (rammetilskudd mv.);157,84;228,99
+2014;utgift;vei;Samferdsel: vei;23,88;34,64
+2014;utgift;kollektiv;Samferdsel: jernbane og kollektiv;21,09;30,60
+2014;utgift;samfAnnet;Samferdsel: fly, kyst og post;4,60;6,67
+2014;utgift;justis;Politi og justis;28,88;41,90
+2014;utgift;innvandring;Innvandring og integrering;15,04;21,82
+2014;utgift;bistand;Bistand;25,61;37,15
+2014;utgift;klima;Klima og miljø;8,20;11,90
+2014;utgift;landbruk;Landbruk og mat;17,42;25,27
+2014;utgift;naering;Næring og fiskeri;9,53;13,83
+2014;utgift;kultur;Kultur;12,24;17,76
+2014;utgift;renter;Renter på statsgjelden;10,76;15,61
+2014;utgift;annet;Alt annet;74,22;107,68
+2014;inntekt;skatt;Skatt på inntekt og formue;249,30;361,68
+2014;inntekt;agatr;Arbeidsgiveravgift og trygdeavgift;287,80;417,54
+2014;inntekt;mva;Merverdiavgift;251,00;364,15
+2014;inntekt;bil;Avgifter på bil og drivstoff;50,70;73,55
+2014;inntekt;el;Elavgift;7,90;11,46
+2014;inntekt;tobalk;Avgifter på tobakk og alkohol;19,50;28,29
+2014;inntekt;annetInn;Andre avgifter og inntekter;82,70;119,98
+2015;utgift;forsvar;Forsvar;43,79;62,24
+2015;utgift;ukraina;Militær støtte til Ukraina;0,00;0,00
+2015;utgift;sykehus;Helse: sykehusene;131,43;186,81
+2015;utgift;helseAnnet;Helse: legemidler, fastlege og annen helse;34,10;48,47
+2015;utgift;omsorg;Eldreomsorg og kommunale helse- og omsorgstjenester (statlige tilskudd);8,55;12,15
+2015;utgift;skole;Skole (statlige tilskudd);9,69;13,77
+2015;utgift;barnehage;Barnehage (statlige tilskudd);0,45;0,64
+2015;utgift;hoyere;Høyere utdanning, fagskoler og forskning;52,46;74,57
+2015;utgift;familie;Familie og barnevern;46,47;66,05
+2015;utgift;pensjon;Alderspensjon;192,59;273,75
+2015;utgift;trygd;Sykepenger, uføretrygd, arbeid og NAV;213,57;303,57
+2015;utgift;kommuner;Kommuner og fylker (rammetilskudd mv.);160,87;228,66
+2015;utgift;vei;Samferdsel: vei;26,58;37,78
+2015;utgift;kollektiv;Samferdsel: jernbane og kollektiv;23,60;33,54
+2015;utgift;samfAnnet;Samferdsel: fly, kyst og post;5,09;7,23
+2015;utgift;justis;Politi og justis;29,69;42,20
+2015;utgift;innvandring;Innvandring og integrering;14,83;21,08
+2015;utgift;bistand;Bistand;27,15;38,59
+2015;utgift;klima;Klima og miljø;8,07;11,47
+2015;utgift;landbruk;Landbruk og mat;17,29;24,58
+2015;utgift;naering;Næring og fiskeri;9,75;13,86
+2015;utgift;kultur;Kultur;12,64;17,97
+2015;utgift;renter;Renter på statsgjelden;12,91;18,35
+2015;utgift;annet;Alt annet;82,22;116,87
+2015;inntekt;skatt;Skatt på inntekt og formue;259,00;368,14
+2015;inntekt;agatr;Arbeidsgiveravgift og trygdeavgift;302,90;430,54
+2015;inntekt;mva;Merverdiavgift;256,20;364,16
+2015;inntekt;bil;Avgifter på bil og drivstoff;47,30;67,23
+2015;inntekt;el;Elavgift;8,90;12,65
+2015;inntekt;tobalk;Avgifter på tobakk og alkohol;19,80;28,14
+2015;inntekt;annetInn;Andre avgifter og inntekter;95,50;135,74
+2016;utgift;forsvar;Forsvar;48,89;67,05
+2016;utgift;ukraina;Militær støtte til Ukraina;0,00;0,00
+2016;utgift;sykehus;Helse: sykehusene;140,33;192,45
+2016;utgift;helseAnnet;Helse: legemidler, fastlege og annen helse;35,37;48,51
+2016;utgift;omsorg;Eldreomsorg og kommunale helse- og omsorgstjenester (statlige tilskudd);9,29;12,74
+2016;utgift;skole;Skole (statlige tilskudd);11,06;15,17
+2016;utgift;barnehage;Barnehage (statlige tilskudd);0,61;0,84
+2016;utgift;hoyere;Høyere utdanning, fagskoler og forskning;55,36;75,92
+2016;utgift;familie;Familie og barnevern;48,91;67,07
+2016;utgift;pensjon;Alderspensjon;204,90;281,00
+2016;utgift;trygd;Sykepenger, uføretrygd, arbeid og NAV;221,00;303,08
+2016;utgift;kommuner;Kommuner og fylker (rammetilskudd mv.);167,05;229,09
+2016;utgift;vei;Samferdsel: vei;30,73;42,14
+2016;utgift;kollektiv;Samferdsel: jernbane og kollektiv;23,90;32,78
+2016;utgift;samfAnnet;Samferdsel: fly, kyst og post;5,14;7,05
+2016;utgift;justis;Politi og justis;33,16;45,48
+2016;utgift;innvandring;Innvandring og integrering;27,31;37,45
+2016;utgift;bistand;Bistand;26,00;35,66
+2016;utgift;klima;Klima og miljø;8,93;12,25
+2016;utgift;landbruk;Landbruk og mat;17,46;23,94
+2016;utgift;naering;Næring og fiskeri;9,91;13,59
+2016;utgift;kultur;Kultur;13,06;17,91
+2016;utgift;renter;Renter på statsgjelden;10,74;14,73
+2016;utgift;annet;Alt annet;79,30;108,75
+2016;inntekt;skatt;Skatt på inntekt og formue;251,10;344,35
+2016;inntekt;agatr;Arbeidsgiveravgift og trygdeavgift;310,30;425,54
+2016;inntekt;mva;Merverdiavgift;263,60;361,50
+2016;inntekt;bil;Avgifter på bil og drivstoff;46,60;63,91
+2016;inntekt;el;Elavgift;9,70;13,30
+2016;inntekt;tobalk;Avgifter på tobakk og alkohol;20,20;27,70
+2016;inntekt;annetInn;Andre avgifter og inntekter;117,90;161,69
+2017;utgift;forsvar;Forsvar;51,25;69,04
+2017;utgift;ukraina;Militær støtte til Ukraina;0,00;0,00
+2017;utgift;sykehus;Helse: sykehusene;141,16;190,16
+2017;utgift;helseAnnet;Helse: legemidler, fastlege og annen helse;37,14;50,03
+2017;utgift;omsorg;Eldreomsorg og kommunale helse- og omsorgstjenester (statlige tilskudd);11,44;15,41
+2017;utgift;skole;Skole (statlige tilskudd);11,80;15,90
+2017;utgift;barnehage;Barnehage (statlige tilskudd);0,82;1,10
+2017;utgift;hoyere;Høyere utdanning, fagskoler og forskning;58,10;78,27
+2017;utgift;familie;Familie og barnevern;48,54;65,39
+2017;utgift;pensjon;Alderspensjon;217,24;292,66
+2017;utgift;trygd;Sykepenger, uføretrygd, arbeid og NAV;223,07;300,51
+2017;utgift;kommuner;Kommuner og fylker (rammetilskudd mv.);171,08;230,47
+2017;utgift;vei;Samferdsel: vei;31,64;42,62
+2017;utgift;kollektiv;Samferdsel: jernbane og kollektiv;29,47;39,70
+2017;utgift;samfAnnet;Samferdsel: fly, kyst og post;4,95;6,67
+2017;utgift;justis;Politi og justis;35,84;48,28
+2017;utgift;innvandring;Innvandring og integrering;26,48;35,67
+2017;utgift;bistand;Bistand;26,81;36,12
+2017;utgift;klima;Klima og miljø;10,38;13,98
+2017;utgift;landbruk;Landbruk og mat;18,03;24,29
+2017;utgift;naering;Næring og fiskeri;11,63;15,67
+2017;utgift;kultur;Kultur;13,65;18,39
+2017;utgift;renter;Renter på statsgjelden;11,66;15,71
+2017;utgift;annet;Alt annet;84,13;113,34
+2017;inntekt;skatt;Skatt på inntekt og formue;239,90;323,18
+2017;inntekt;agatr;Arbeidsgiveravgift og trygdeavgift;316,70;426,65
+2017;inntekt;mva;Merverdiavgift;270,30;364,14
+2017;inntekt;bil;Avgifter på bil og drivstoff;45,10;60,76
+2017;inntekt;el;Elavgift;10,50;14,15
+2017;inntekt;tobalk;Avgifter på tobakk og alkohol;20,80;28,02
+2017;inntekt;annetInn;Andre avgifter og inntekter;113,50;152,90
+2018;utgift;forsvar;Forsvar;54,95;72,09
+2018;utgift;ukraina;Militær støtte til Ukraina;0,00;0,00
+2018;utgift;sykehus;Helse: sykehusene;147,75;193,83
+2018;utgift;helseAnnet;Helse: legemidler, fastlege og annen helse;37,88;49,69
+2018;utgift;omsorg;Eldreomsorg og kommunale helse- og omsorgstjenester (statlige tilskudd);12,31;16,15
+2018;utgift;skole;Skole (statlige tilskudd);12,12;15,90
+2018;utgift;barnehage;Barnehage (statlige tilskudd);0,71;0,93
+2018;utgift;hoyere;Høyere utdanning, fagskoler og forskning;61,51;80,69
+2018;utgift;familie;Familie og barnevern;48,01;62,98
+2018;utgift;pensjon;Alderspensjon;225,27;295,53
+2018;utgift;trygd;Sykepenger, uføretrygd, arbeid og NAV;223,60;293,34
+2018;utgift;kommuner;Kommuner og fylker (rammetilskudd mv.);174,44;228,85
+2018;utgift;vei;Samferdsel: vei;35,45;46,51
+2018;utgift;kollektiv;Samferdsel: jernbane og kollektiv;27,17;35,64
+2018;utgift;samfAnnet;Samferdsel: fly, kyst og post;5,08;6,66
+2018;utgift;justis;Politi og justis;37,08;48,64
+2018;utgift;innvandring;Innvandring og integrering;21,75;28,53
+2018;utgift;bistand;Bistand;29,39;38,56
+2018;utgift;klima;Klima og miljø;10,70;14,04
+2018;utgift;landbruk;Landbruk og mat;18,58;24,37
+2018;utgift;naering;Næring og fiskeri;10,85;14,23
+2018;utgift;kultur;Kultur;14,19;18,62
+2018;utgift;renter;Renter på statsgjelden;8,92;11,70
+2018;utgift;annet;Alt annet;85,32;111,93
+2018;inntekt;skatt;Skatt på inntekt og formue;246,80;323,78
+2018;inntekt;agatr;Arbeidsgiveravgift og trygdeavgift;326,80;428,73
+2018;inntekt;mva;Merverdiavgift;291,50;382,42
+2018;inntekt;bil;Avgifter på bil og drivstoff;39,80;52,21
+2018;inntekt;el;Elavgift;11,10;14,56
+2018;inntekt;tobalk;Avgifter på tobakk og alkohol;20,90;27,42
+2018;inntekt;annetInn;Andre avgifter og inntekter;110,70;145,23
+2019;utgift;forsvar;Forsvar;58,86;75,58
+2019;utgift;ukraina;Militær støtte til Ukraina;0,00;0,00
+2019;utgift;sykehus;Helse: sykehusene;158,79;203,89
+2019;utgift;helseAnnet;Helse: legemidler, fastlege og annen helse;38,03;48,83
+2019;utgift;omsorg;Eldreomsorg og kommunale helse- og omsorgstjenester (statlige tilskudd);13,18;16,92
+2019;utgift;skole;Skole (statlige tilskudd);12,73;16,35
+2019;utgift;barnehage;Barnehage (statlige tilskudd);0,97;1,25
+2019;utgift;hoyere;Høyere utdanning, fagskoler og forskning;64,05;82,24
+2019;utgift;familie;Familie og barnevern;44,81;57,54
+2019;utgift;pensjon;Alderspensjon;234,36;300,93
+2019;utgift;trygd;Sykepenger, uføretrygd, arbeid og NAV;221,50;284,42
+2019;utgift;kommuner;Kommuner og fylker (rammetilskudd mv.);181,68;233,28
+2019;utgift;vei;Samferdsel: vei;36,88;47,36
+2019;utgift;kollektiv;Samferdsel: jernbane og kollektiv;30,44;39,09
+2019;utgift;samfAnnet;Samferdsel: fly, kyst og post;5,67;7,28
+2019;utgift;justis;Politi og justis;39,26;50,41
+2019;utgift;innvandring;Innvandring og integrering;16,47;21,15
+2019;utgift;bistand;Bistand;32,44;41,65
+2019;utgift;klima;Klima og miljø;14,24;18,28
+2019;utgift;landbruk;Landbruk og mat;19,50;25,04
+2019;utgift;naering;Næring og fiskeri;11,73;15,06
+2019;utgift;kultur;Kultur;15,02;19,29
+2019;utgift;renter;Renter på statsgjelden;10,53;13,52
+2019;utgift;annet;Alt annet;90,74;116,51
+2019;inntekt;skatt;Skatt på inntekt og formue;268,10;344,25
+2019;inntekt;agatr;Arbeidsgiveravgift og trygdeavgift;342,50;439,78
+2019;inntekt;mva;Merverdiavgift;310,00;398,05
+2019;inntekt;bil;Avgifter på bil og drivstoff;42,50;54,57
+2019;inntekt;el;Elavgift;11,00;14,12
+2019;inntekt;tobalk;Avgifter på tobakk og alkohol;20,80;26,71
+2019;inntekt;annetInn;Andre avgifter og inntekter;124,50;159,86
+2020;utgift;forsvar;Forsvar;60,98;77,28
+2020;utgift;ukraina;Militær støtte til Ukraina;0,00;0,00
+2020;utgift;sykehus;Helse: sykehusene;167,58;212,38
+2020;utgift;helseAnnet;Helse: legemidler, fastlege og annen helse;40,45;51,26
+2020;utgift;omsorg;Eldreomsorg og kommunale helse- og omsorgstjenester (statlige tilskudd);13,10;16,60
+2020;utgift;skole;Skole (statlige tilskudd);11,47;14,54
+2020;utgift;barnehage;Barnehage (statlige tilskudd);0,34;0,43
+2020;utgift;hoyere;Høyere utdanning, fagskoler og forskning;66,74;84,58
+2020;utgift;familie;Familie og barnevern;49,50;62,73
+2020;utgift;pensjon;Alderspensjon;246,52;312,42
+2020;utgift;trygd;Sykepenger, uføretrygd, arbeid og NAV;231,37;293,22
+2020;utgift;kommuner;Kommuner og fylker (rammetilskudd mv.);191,82;243,10
+2020;utgift;vei;Samferdsel: vei;36,73;46,55
+2020;utgift;kollektiv;Samferdsel: jernbane og kollektiv;32,70;41,44
+2020;utgift;samfAnnet;Samferdsel: fly, kyst og post;4,75;6,02
+2020;utgift;justis;Politi og justis;40,14;50,87
+2020;utgift;innvandring;Innvandring og integrering;14,59;18,49
+2020;utgift;bistand;Bistand;33,68;42,68
+2020;utgift;klima;Klima og miljø;15,49;19,63
+2020;utgift;landbruk;Landbruk og mat;20,47;25,94
+2020;utgift;naering;Næring og fiskeri;11,99;15,20
+2020;utgift;kultur;Kultur;19,91;25,23
+2020;utgift;renter;Renter på statsgjelden;10,02;12,70
+2020;utgift;annet;Alt annet;94,24;119,43
+2020;inntekt;skatt;Skatt på inntekt og formue;291,10;368,92
+2020;inntekt;agatr;Arbeidsgiveravgift og trygdeavgift;359,10;455,10
+2020;inntekt;mva;Merverdiavgift;325,60;412,65
+2020;inntekt;bil;Avgifter på bil og drivstoff;37,70;47,78
+2020;inntekt;el;Elavgift;11,30;14,32
+2020;inntekt;tobalk;Avgifter på tobakk og alkohol;21,20;26,87
+2020;inntekt;annetInn;Andre avgifter og inntekter;127,50;161,59
+2021;utgift;forsvar;Forsvar;64,77;79,28
+2021;utgift;ukraina;Militær støtte til Ukraina;0,00;0,00
+2021;utgift;sykehus;Helse: sykehusene;178,73;218,77
+2021;utgift;helseAnnet;Helse: legemidler, fastlege og annen helse;49,25;60,28
+2021;utgift;omsorg;Eldreomsorg og kommunale helse- og omsorgstjenester (statlige tilskudd);14,68;17,97
+2021;utgift;skole;Skole (statlige tilskudd);12,71;15,56
+2021;utgift;barnehage;Barnehage (statlige tilskudd);0,70;0,86
+2021;utgift;hoyere;Høyere utdanning, fagskoler og forskning;69,86;85,51
+2021;utgift;familie;Familie og barnevern;51,77;63,37
+2021;utgift;pensjon;Alderspensjon;255,44;312,66
+2021;utgift;trygd;Sykepenger, uføretrygd, arbeid og NAV;255,63;312,89
+2021;utgift;kommuner;Kommuner og fylker (rammetilskudd mv.);197,77;242,07
+2021;utgift;vei;Samferdsel: vei;36,59;44,79
+2021;utgift;kollektiv;Samferdsel: jernbane og kollektiv;38,85;47,55
+2021;utgift;samfAnnet;Samferdsel: fly, kyst og post;6,26;7,66
+2021;utgift;justis;Politi og justis;40,71;49,83
+2021;utgift;innvandring;Innvandring og integrering;12,04;14,74
+2021;utgift;bistand;Bistand;33,13;40,55
+2021;utgift;klima;Klima og miljø;16,77;20,53
+2021;utgift;landbruk;Landbruk og mat;21,13;25,86
+2021;utgift;naering;Næring og fiskeri;21,18;25,92
+2021;utgift;kultur;Kultur;23,44;28,69
+2021;utgift;renter;Renter på statsgjelden;10,16;12,44
+2021;utgift;annet;Alt annet;103,33;126,48
+2021;inntekt;skatt;Skatt på inntekt og formue;256,90;314,45
+2021;inntekt;agatr;Arbeidsgiveravgift og trygdeavgift;358,50;438,81
+2021;inntekt;mva;Merverdiavgift;324,60;397,31
+2021;inntekt;bil;Avgifter på bil og drivstoff;33,90;41,49
+2021;inntekt;el;Elavgift;11,40;13,95
+2021;inntekt;tobalk;Avgifter på tobakk og alkohol;19,60;23,99
+2021;inntekt;annetInn;Andre avgifter og inntekter;113,40;138,80
+2022;utgift;forsvar;Forsvar;69,05;79,89
+2022;utgift;ukraina;Militær støtte til Ukraina;0,00;0,00
+2022;utgift;sykehus;Helse: sykehusene;182,39;211,02
+2022;utgift;helseAnnet;Helse: legemidler, fastlege og annen helse;48,58;56,21
+2022;utgift;omsorg;Eldreomsorg og kommunale helse- og omsorgstjenester (statlige tilskudd);11,19;12,95
+2022;utgift;skole;Skole (statlige tilskudd);13,12;15,18
+2022;utgift;barnehage;Barnehage (statlige tilskudd);0,77;0,89
+2022;utgift;hoyere;Høyere utdanning, fagskoler og forskning;72,80;84,23
+2022;utgift;familie;Familie og barnevern;53,31;61,68
+2022;utgift;pensjon;Alderspensjon;271,48;314,10
+2022;utgift;trygd;Sykepenger, uføretrygd, arbeid og NAV;260,66;301,58
+2022;utgift;kommuner;Kommuner og fylker (rammetilskudd mv.);202,12;233,85
+2022;utgift;vei;Samferdsel: vei;39,92;46,19
+2022;utgift;kollektiv;Samferdsel: jernbane og kollektiv;38,34;44,36
+2022;utgift;samfAnnet;Samferdsel: fly, kyst og post;2,87;3,32
+2022;utgift;justis;Politi og justis;43,58;50,42
+2022;utgift;innvandring;Innvandring og integrering;10,65;12,32
+2022;utgift;bistand;Bistand;35,55;41,13
+2022;utgift;klima;Klima og miljø;17,87;20,68
+2022;utgift;landbruk;Landbruk og mat;23,67;27,39
+2022;utgift;naering;Næring og fiskeri;17,33;20,05
+2022;utgift;kultur;Kultur;21,96;25,41
+2022;utgift;renter;Renter på statsgjelden;10,25;11,86
+2022;utgift;annet;Alt annet;107,66;124,56
+2022;inntekt;skatt;Skatt på inntekt og formue;322,10;372,67
+2022;inntekt;agatr;Arbeidsgiveravgift og trygdeavgift;378,00;437,34
+2022;inntekt;mva;Merverdiavgift;360,50;417,10
+2022;inntekt;bil;Avgifter på bil og drivstoff;34,60;40,03
+2022;inntekt;el;Elavgift;9,80;11,34
+2022;inntekt;tobalk;Avgifter på tobakk og alkohol;22,80;26,38
+2022;inntekt;annetInn;Andre avgifter og inntekter;127,20;147,17
+2023;utgift;forsvar;Forsvar;75,24;82,53
+2023;utgift;ukraina;Militær støtte til Ukraina;0,57;0,63
+2023;utgift;sykehus;Helse: sykehusene;200,00;219,39
+2023;utgift;helseAnnet;Helse: legemidler, fastlege og annen helse;49,83;54,66
+2023;utgift;omsorg;Eldreomsorg og kommunale helse- og omsorgstjenester (statlige tilskudd);10,60;11,63
+2023;utgift;skole;Skole (statlige tilskudd);13,57;14,89
+2023;utgift;barnehage;Barnehage (statlige tilskudd);1,09;1,20
+2023;utgift;hoyere;Høyere utdanning, fagskoler og forskning;76,53;83,95
+2023;utgift;familie;Familie og barnevern;58,69;64,38
+2023;utgift;pensjon;Alderspensjon;292,00;320,31
+2023;utgift;trygd;Sykepenger, uføretrygd, arbeid og NAV;270,64;296,87
+2023;utgift;kommuner;Kommuner og fylker (rammetilskudd mv.);217,54;238,63
+2023;utgift;vei;Samferdsel: vei;39,78;43,64
+2023;utgift;kollektiv;Samferdsel: jernbane og kollektiv;38,44;42,17
+2023;utgift;samfAnnet;Samferdsel: fly, kyst og post;4,74;5,20
+2023;utgift;justis;Politi og justis;44,76;49,10
+2023;utgift;innvandring;Innvandring og integrering;24,73;27,13
+2023;utgift;bistand;Bistand;37,35;40,97
+2023;utgift;klima;Klima og miljø;22,44;24,62
+2023;utgift;landbruk;Landbruk og mat;29,51;32,37
+2023;utgift;naering;Næring og fiskeri;17,79;19,51
+2023;utgift;kultur;Kultur;23,38;25,65
+2023;utgift;renter;Renter på statsgjelden;11,53;12,65
+2023;utgift;annet;Alt annet;164,74;180,71
+2023;inntekt;skatt;Skatt på inntekt og formue;409,60;449,30
+2023;inntekt;agatr;Arbeidsgiveravgift og trygdeavgift;421,20;462,03
+2023;inntekt;mva;Merverdiavgift;392,90;430,99
+2023;inntekt;bil;Avgifter på bil og drivstoff;33,60;36,86
+2023;inntekt;el;Elavgift;9,90;10,86
+2023;inntekt;tobalk;Avgifter på tobakk og alkohol;22,40;24,57
+2023;inntekt;annetInn;Andre avgifter og inntekter;179,00;196,35
+2024;utgift;forsvar;Forsvar;86,37;91,87
+2024;utgift;ukraina;Militær støtte til Ukraina;4,45;4,73
+2024;utgift;sykehus;Helse: sykehusene;215,19;228,89
+2024;utgift;helseAnnet;Helse: legemidler, fastlege og annen helse;51,56;54,84
+2024;utgift;omsorg;Eldreomsorg og kommunale helse- og omsorgstjenester (statlige tilskudd);10,77;11,46
+2024;utgift;skole;Skole (statlige tilskudd);14,95;15,90
+2024;utgift;barnehage;Barnehage (statlige tilskudd);1,15;1,22
+2024;utgift;hoyere;Høyere utdanning, fagskoler og forskning;82,08;87,31
+2024;utgift;familie;Familie og barnevern;65,14;69,29
+2024;utgift;pensjon;Alderspensjon;320,38;340,78
+2024;utgift;trygd;Sykepenger, uføretrygd, arbeid og NAV;304,47;323,86
+2024;utgift;kommuner;Kommuner og fylker (rammetilskudd mv.);238,09;253,25
+2024;utgift;vei;Samferdsel: vei;43,07;45,81
+2024;utgift;kollektiv;Samferdsel: jernbane og kollektiv;40,86;43,46
+2024;utgift;samfAnnet;Samferdsel: fly, kyst og post;7,40;7,87
+2024;utgift;justis;Politi og justis;48,05;51,11
+2024;utgift;innvandring;Innvandring og integrering;37,85;40,26
+2024;utgift;bistand;Bistand;42,64;45,36
+2024;utgift;klima;Klima og miljø;26,77;28,47
+2024;utgift;landbruk;Landbruk og mat;31,37;33,37
+2024;utgift;naering;Næring og fiskeri;20,14;21,42
+2024;utgift;kultur;Kultur;24,59;26,16
+2024;utgift;renter;Renter på statsgjelden;12,45;13,24
+2024;utgift;annet;Alt annet;137,19;145,93
+2024;inntekt;skatt;Skatt på inntekt og formue;418,50;445,15
+2024;inntekt;agatr;Arbeidsgiveravgift og trygdeavgift;455,50;484,50
+2024;inntekt;mva;Merverdiavgift;398,90;424,30
+2024;inntekt;bil;Avgifter på bil og drivstoff;31,70;33,72
+2024;inntekt;el;Elavgift;8,20;8,72
+2024;inntekt;tobalk;Avgifter på tobakk og alkohol;24,30;25,85
+2024;inntekt;annetInn;Andre avgifter og inntekter;193,40;205,71
+2025;utgift;forsvar;Forsvar;108,04;111,47
+2025;utgift;ukraina;Militær støtte til Ukraina;17,01;17,55
+2025;utgift;sykehus;Helse: sykehusene;228,64;235,90
+2025;utgift;helseAnnet;Helse: legemidler, fastlege og annen helse;54,48;56,21
+2025;utgift;omsorg;Eldreomsorg og kommunale helse- og omsorgstjenester (statlige tilskudd);11,07;11,42
+2025;utgift;skole;Skole (statlige tilskudd);16,40;16,92
+2025;utgift;barnehage;Barnehage (statlige tilskudd);1,30;1,34
+2025;utgift;hoyere;Høyere utdanning, fagskoler og forskning;83,60;86,26
+2025;utgift;familie;Familie og barnevern;72,37;74,67
+2025;utgift;pensjon;Alderspensjon;339,60;350,39
+2025;utgift;trygd;Sykepenger, uføretrygd, arbeid og NAV;334,59;345,22
+2025;utgift;kommuner;Kommuner og fylker (rammetilskudd mv.);260,01;268,27
+2025;utgift;vei;Samferdsel: vei;46,89;48,38
+2025;utgift;kollektiv;Samferdsel: jernbane og kollektiv;40,81;42,11
+2025;utgift;samfAnnet;Samferdsel: fly, kyst og post;7,81;8,06
+2025;utgift;justis;Politi og justis;52,67;54,34
+2025;utgift;innvandring;Innvandring og integrering;38,41;39,63
+2025;utgift;bistand;Bistand;45,42;46,86
+2025;utgift;klima;Klima og miljø;28,28;29,18
+2025;utgift;landbruk;Landbruk og mat;33,61;34,68
+2025;utgift;naering;Næring og fiskeri;20,28;20,92
+2025;utgift;kultur;Kultur;25,80;26,62
+2025;utgift;renter;Renter på statsgjelden;16,43;16,95
+2025;utgift;annet;Alt annet;139,72;144,16
+2025;inntekt;skatt;Skatt på inntekt og formue;434,90;448,71
+2025;inntekt;agatr;Arbeidsgiveravgift og trygdeavgift;466,60;481,42
+2025;inntekt;mva;Merverdiavgift;409,30;422,30
+2025;inntekt;bil;Avgifter på bil og drivstoff;28,70;29,61
+2025;inntekt;el;Elavgift;10,80;11,14
+2025;inntekt;tobalk;Avgifter på tobakk og alkohol;24,40;25,18
+2025;inntekt;annetInn;Andre avgifter og inntekter;202,70;209,14
+2026;utgift;forsvar;Forsvar;112,58;112,58
+2026;utgift;ukraina;Militær støtte til Ukraina;67,21;67,21
+2026;utgift;sykehus;Helse: sykehusene;237,43;237,43
+2026;utgift;helseAnnet;Helse: legemidler, fastlege og annen helse;57,26;57,26
+2026;utgift;omsorg;Eldreomsorg og kommunale helse- og omsorgstjenester (statlige tilskudd);10,81;10,81
+2026;utgift;skole;Skole (statlige tilskudd);15,93;15,93
+2026;utgift;barnehage;Barnehage (statlige tilskudd);1,95;1,95
+2026;utgift;hoyere;Høyere utdanning, fagskoler og forskning;89,33;89,33
+2026;utgift;familie;Familie og barnevern;77,47;77,47
+2026;utgift;pensjon;Alderspensjon;356,02;356,02
+2026;utgift;trygd;Sykepenger, uføretrygd, arbeid og NAV;360,13;360,13
+2026;utgift;kommuner;Kommuner og fylker (rammetilskudd mv.);279,37;279,37
+2026;utgift;vei;Samferdsel: vei;50,40;50,40
+2026;utgift;kollektiv;Samferdsel: jernbane og kollektiv;40,60;40,60
+2026;utgift;samfAnnet;Samferdsel: fly, kyst og post;7,49;7,49
+2026;utgift;justis;Politi og justis;55,25;55,25
+2026;utgift;innvandring;Innvandring og integrering;30,70;30,70
+2026;utgift;bistand;Bistand;45,25;45,25
+2026;utgift;klima;Klima og miljø;27,84;27,84
+2026;utgift;landbruk;Landbruk og mat;34,99;34,99
+2026;utgift;naering;Næring og fiskeri;22,86;22,86
+2026;utgift;kultur;Kultur;27,11;27,11
+2026;utgift;renter;Renter på statsgjelden;20,08;20,08
+2026;utgift;annet;Alt annet;146,04;146,04
+2026;inntekt;skatt;Skatt på inntekt og formue;514,90;514,90
+2026;inntekt;agatr;Arbeidsgiveravgift og trygdeavgift;514,20;514,20
+2026;inntekt;mva;Merverdiavgift;421,00;421,00
+2026;inntekt;bil;Avgifter på bil og drivstoff;26,70;26,70
+2026;inntekt;el;Elavgift;6,20;6,20
+2026;inntekt;tobalk;Avgifter på tobakk og alkohol;24,00;24,00
+2026;inntekt;annetInn;Andre avgifter og inntekter;210,20;210,20
