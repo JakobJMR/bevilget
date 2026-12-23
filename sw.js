@@ -1,10 +1,10 @@
 /* Bevilget service worker: gjør siden tilgjengelig offline når Bevilget er installert som app.
    Registreres bare i installert app (se index.html). Lagrer bare sidens egne, offentlige filer, aldri noe brukeren skriver inn.
    Øk VERSION når du publiserer en ny versjon, så hentes alt på nytt. */
-const VERSION = 'bevilget-v11c';
-const PRECACHE = ['./', './index.html', './metode.html', './om.html', './personvern.html', './informasjonskapsler.html', './ansvar.html', './analysemetode.html', './data/kapitler.json',
-  './manifest.webmanifest', './fonts/PublicSans.woff2', './fonts/SourceSerif4.woff2', './fonts/SchibstedGrotesk.woff2',
-  './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png', './icons/apple-touch-icon.png'];
+const VERSION = 'bevilget-v11d';
+const PRECACHE = ['./', './index.html', './metode.html', './om.html', './personvern.html', './informasjonskapsler.html', './ansvar.html', './analysemetode.html', './kapitler.json',
+  './manifest.webmanifest', './PublicSans.woff2', './SourceSerif4.woff2', './SchibstedGrotesk.woff2',
+  './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(PRECACHE)).then(() => self.skipWaiting()));
