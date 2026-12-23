@@ -301,6 +301,10 @@ try{var t=localStorage.getItem('bevilget.tema');if(t==='light'||t==='dark')docum
 @media(max-width:600px){.vis button{padding:4px 7px;font-size:13px}.brand .bs{display:none}.mny{min-width:min(94vw,360px)}.f3 details{display:block}}
 @media print{header.top,.tabs,footer,.noprint,.vrad,.f3,#pop,.kd,section.band:has(details.kd){display:none!important}
  body{background:#fff;color:#000}.view[hidden]{display:none!important}.bf .kpis2 b{color:#000}.bars i{background:#555!important}}
+/* v11e: verdifelt over søyler */
+.bt-tip{position:fixed;display:none;z-index:50;min-width:190px}.bt-tip b{display:block;margin-bottom:2px}.bt-tip .bt-m{margin:4px 0 0;font-size:12px;color:var(--soft);max-width:230px}
+.bars i[data-bt],.spark i[data-bt]{cursor:default}.bars i.bt-p,.spark i.bt-p{opacity:1;outline:2px solid var(--ink);outline-offset:-2px}
+@media print{.bt-tip{display:none!important}}
 
 </style>
 <style>
@@ -2098,10 +2102,20 @@ function sok(q){q=norm(q);const iL=KAP.aar.length-1;
   if(q.length>=2&&ord.test(navn))add(r[0],navn.startsWith(q)?80:72);else if(q.length>=6&&navn.includes(q))add(r[0],55);}
  const by=new Map(KAP.k.map(r=>[r[0],r])),akt=r=>r[3][iL]!=null?1:0;
  return {syn,hits:[...hits.keys()].map(k=>by.get(k)).sort((a,b)=>(hits.get(b[0])-hits.get(a[0]))||(akt(b)-akt(a))||((b[3][iL]||0)-(a[3][iL]||0)))};}
+/* v11e: verdifelt når musa (eller fingeren) er over en søyle i faktaark og faktakort, som i de andre grafene. */
+function btTekst(y,nom,real,endr,brudd){return [y,'Vedtatt|'+nom,'I 2026-kroner|'+real,endr==null?'':'Fra året før|'+pct(endr)+' (faste kr)',brudd?'!Over 30 % endring, mulig brudd i serien':''].filter(Boolean).join('~');}
+const BT=document.createElement('div');BT.className='tip bt-tip';BT.setAttribute('role','tooltip');document.body.appendChild(BT);
+function btVis(el,x,y){const d=el.dataset.bt.split('~');BT.innerHTML='<b>'+esc(d[0])+'</b><table>'+d.slice(1).filter(l=>l[0]!=='!').map(l=>{const [a,b]=l.split('|');return '<tr><td>'+esc(a)+'</td><td>'+esc(b)+'</td></tr>';}).join('')+'</table>'+d.filter(l=>l[0]==='!').map(l=>'<p class="bt-m">'+esc(l.slice(1))+'</p>').join('');
+ BT.style.display='block';const w=BT.offsetWidth,h=BT.offsetHeight;let l=x+14;if(l+w>innerWidth-8)l=x-w-14;BT.style.left=Math.max(8,l)+'px';BT.style.top=Math.max(8,y-h-12)+'px';
+ document.querySelectorAll('[data-bt].bt-p').forEach(e=>e.classList.remove('bt-p'));el.classList.add('bt-p');}
+function btSkjul(){BT.style.display='none';document.querySelectorAll('[data-bt].bt-p').forEach(e=>e.classList.remove('bt-p'));}
+document.addEventListener('pointermove',e=>{if(e.pointerType==='touch')return;const el=e.target.closest&&e.target.closest('[data-bt]');el?btVis(el,e.clientX,e.clientY):BT.style.display==='block'&&btSkjul();});
+document.addEventListener('pointerdown',e=>{const el=e.target.closest&&e.target.closest('[data-bt]');el?btVis(el,e.clientX,e.clientY):btSkjul();});
+addEventListener('scroll',()=>{if(BT.style.display==='block')btSkjul();},{passive:true});
 function kort(r){const ys=KAP.aar,v=r[3],iL=ys.length-1,li=sisteI(v),y=ys[li],m=v[li],p=li>0?v[li-1]:null;
  const nom=p?m/p-1:null,real=p?(m*r26(y))/(p*r26(ys[li-1]))-1:null,pi=m*1e6/POP[y];
  const re=v.map((x,i)=>x==null?null:x*r26(ys[i])),mx=Math.max(...re.filter(x=>x!=null),0.001);
- const spark=re.map((x,i)=>x==null?'<i class="n"></i>':`<i class="${i===li?'s':''}" style="height:${Math.max(1,x/mx*100).toFixed(1)}%" title="${ys[i]}: ${mill(v[i])}"></i>`).join('');
+ const spark=re.map((x,i)=>x==null?'<i class="n"></i>':`<i class="${i===li?'s':''}" style="height:${Math.max(1,x/mx*100).toFixed(1)}%" data-bt="${esc(btTekst(ys[i],mill(v[i]),mill(re[i]),i>0&&re[i-1]>0?re[i]/re[i-1]-1:null,false))}"></i>`).join('');
  const dir=nom>=0?'mer':'mindre';
  const sit=`Stortinget vedtok ${mill(m)} til kap. ${r[0]} ${r[1]} for ${y}`+(nom!=null?`, ${fmt(Math.abs(nom*100),1)} % ${dir} enn i ${ys[li-1]} i løpende kroner`:'')+` (Bevilget.no, blå bok ${y}).`;
  const tab='<table><thead><tr><th>År</th><th>Mill. kr</th><th>Mill. 2026-kr</th></tr></thead><tbody>'+v.map((x,i)=>x==null?'':`<tr><td>${ys[i]}</td><td>${fmt(x,1)}</td><td>${fmt(x*r26(ys[i]),1)}</td></tr>`).join('')+'</tbody></table>';
@@ -2164,7 +2178,7 @@ function renderBrief(){const sel=$('briefSel');
  +`<div class="kpis2"><div><b>${fmt(m,1)} mrd. kr</b><span>vedtatt ${y}</span></div><div><b>ca. ${fmt(rnd(pi))} kr</b><span>per innbygger i ${y}</span></div>`
  +`<div><b>${fmt(andel*100,1)} %</b><span>av utgiftene utenom olje</span></div><div><b>${pct(r1)}</b><span>fra ${y-1}, faste kroner</span></div>`
  +(r10!=null?`<div><b>${pct(r10,0)}</b><span>siden ${y-10}, faste kroner</span></div>`:'')+'</div>'
- +`<h2>Utvikling ${ys[0]}–${y}, mrd. 2026-kroner</h2><div class="bars" role="img" aria-label="Søyler for hvert år">${re.map((v,i)=>`<i class="${i===n-1?'s':''}${br[i]?' b':''}" style="height:${Math.max(0.5,v/mx*100).toFixed(1)}%" title="${ys[i]}: ${fmt(v,1)} mrd. 2026-kr"></i>`).join('')}</div>`
+ +`<h2>Utvikling ${ys[0]}–${y}, mrd. 2026-kroner</h2><div class="bars" role="img" aria-label="Søyler for hvert år">${re.map((v,i)=>`<i class="${i===n-1?'s':''}${br[i]?' b':''}" style="height:${Math.max(0.5,v/mx*100).toFixed(1)}%" data-bt="${esc(btTekst(ys[i],fmt(ser[i],1)+' mrd. kr',fmt(v,1)+' mrd. kr',i>0&&re[i-1]>0?v/re[i-1]-1:null,br[i]))}"></i>`).join('')}</div>`
  +`<div class="ax"><span>${ys[0]}</span><span>${fmt(Math.max(...re),1)} mrd. på det høyeste</span><span>${y}</span></div>`
  +(brY.length?`<p class="merk">Stiplede søyler (${brY.join(', ')}): beløpet endret seg mer enn 30 % fra året før. Det skyldes ofte at oppgaver er flyttet mellom kapitler, altså brudd i serien.</p>`:'')
  +kap
